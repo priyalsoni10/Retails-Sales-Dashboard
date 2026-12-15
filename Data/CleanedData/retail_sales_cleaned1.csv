@@ -1,0 +1,999 @@
+Order_ID,Order_Date,Customer_ID,Customer_Name,Gender,Age,City,State,Product,Category,Quantity,Unit_Price,Discount,Sales,Payment_Mode,Rating
+1001,2025-01-14,C0001,Rohit,Male,40,Jaipur,Rajasthan,Mobile,Electronics,3,25000.0,10,67500.0,Card,2.9
+1002,2025-03-04,C0002,Rahul,Male,30,Indore,Madhya Pradesh,Shoes,Fashion,5,3000.0,15,12750.0,Cash,2.6
+1003,2025-01-18,C0003,Pooja,Male,47,Jaipur,Rajasthan,Shoes,Fashion,2,3000.0,10,5400.0,Cash,4.4
+1004,2025-04-06,C0004,Neha,Female,57,Mumbai,Maharashtra,Shoes,Fashion,3,3000.0,10,8100.0,Card,4.0
+1005,2025-06-01,C0005,Karan,Female,56,Pune,Maharashtra,Headphones,Electronics,5,2000.0,10,9000.0,Card,4.6
+1006,2025-04-14,C0006,Unknown,Male,26,Pune,Maharashtra,Rice,Grocery,5,1200.0,5,5700.0,Net Banking,4.8
+1007,2025-05-20,C0007,Amit,Female,48,Jaipur,Rajasthan,Mobile,Electronics,5,25000.0,0,125000.0,Net Banking,4.0
+1008,2025-06-04,C0008,Amit,Female,33,Indore,Madhya Pradesh,Watch,Accessories,1,4500.0,0,4500.0,Cash,3.1
+1009,2025-05-26,C0009,Amit,Male,19,Delhi,Delhi,Rice,Grocery,3,1200.0,10,3240.0,Card,4.0
+1010,2025-06-11,C0010,Sneha,Male,31,Indore,Madhya Pradesh,Laptop,Electronics,4,55000.0,5,209000.0,UPI,3.7
+1011,2025-04-04,C0011,Vikas,Female,52,Indore,Madhya Pradesh,Mobile,Electronics,3,25000.0,20,60000.0,Net Banking,3.4
+1012,2025-06-01,C0012,Vikas,Male,23,Indore,Madhya Pradesh,Laptop,Electronics,3,55000.0,10,148500.0,Card,3.8
+1013,2025-04-18,C0013,Neha,Female,23,Jaipur,Rajasthan,Mobile,Electronics,5,25000.0,10,112500.0,Card,3.6
+1014,2025-01-21,C0014,Rohit,Male,57,Mumbai,Maharashtra,Headphones,Electronics,3,2000.0,20,4800.0,Cash,4.6
+1015,2025-03-16,C0015,Rahul,Male,38,Jaipur,Rajasthan,Laptop,Electronics,3,55000.0,20,132000.0,Net Banking,3.5
+1016,2025-01-29,C0016,Sneha,Male,25,Jaipur,Rajasthan,Laptop,Electronics,4,55000.0,10,198000.0,Cash,3.3
+1017,2025-02-01,C0017,Rahul,Female,38,Pune,Maharashtra,Mobile,Electronics,1,25000.0,5,23750.0,UPI,2.6
+1018,2025-06-03,C0018,Vikas,Female,21,Delhi,Delhi,Watch,Accessories,1,4500.0,0,4500.0,UPI,3.8
+1019,2025-03-25,C0019,Pooja,Male,47,Pune,Maharashtra,Mobile,Electronics,3,25000.0,10,67500.0,UPI,4.2
+1020,2025-02-25,C0020,Karan,Male,38,Indore,Madhya Pradesh,Watch,Accessories,3,4500.0,5,12825.0,Net Banking,2.6
+1021,2025-03-18,C0021,Priya,Female,23,Mumbai,Maharashtra,Mobile,Electronics,1,25000.0,0,25000.0,Net Banking,5.0
+1022,2025-01-21,C0022,Karan,Female,49,Pune,Maharashtra,Mobile,Electronics,5,25000.0,0,125000.0,UPI,3.0
+1023,2025-01-11,C0023,Amit,Female,48,Bhopal,Madhya Pradesh,Shoes,Fashion,4,3000.0,5,11400.0,UPI,3.7
+1024,2025-02-15,C0024,Rohit,Female,35,Pune,Maharashtra,Laptop,Electronics,2,55000.0,10,99000.0,Card,4.1
+1025,2025-03-21,C0025,Anjali,Female,26,Delhi,Delhi,Watch,Accessories,2,4500.0,5,8550.0,UPI,4.4
+1026,2025-03-07,C0026,Sneha,Male,35,Pune,Maharashtra,Headphones,Electronics,3,2000.0,20,4800.0,Cash,4.7
+1027,2025-03-20,C0027,Priya,Male,27,Jaipur,Rajasthan,Mobile,Electronics,1,25000.0,15,21250.0,Card,2.8
+1028,2025-04-08,C0028,Pooja,Female,19,Indore,Madhya Pradesh,Rice,Grocery,1,1200.0,15,1020.0,Net Banking,4.1
+1029,2025-02-14,C0029,Sneha,Female,58,Mumbai,Maharashtra,Shoes,Fashion,2,3000.0,20,4800.0,Net Banking,4.9
+1030,2025-03-21,C0030,Sneha,Female,47,Bhopal,Madhya Pradesh,Headphones,Electronics,5,2000.0,20,8000.0,Card,2.8
+1031,2025-02-15,C0031,Karan,Male,57,Mumbai,Maharashtra,Laptop,Electronics,3,55000.0,5,156750.0,Net Banking,3.7
+1032,2025-02-18,C0032,Karan,Male,34,Jaipur,Rajasthan,Headphones,Electronics,2,2000.0,0,4000.0,Net Banking,3.8
+1033,2025-01-17,C0033,Anjali,Male,36,Mumbai,Maharashtra,Laptop,Electronics,1,55000.0,15,46750.0,Cash,4.3
+1034,2025-03-08,C0034,Amit,Female,22,Delhi,Delhi,Shoes,Fashion,1,3000.0,10,2700.0,Net Banking,3.9
+1035,2025-01-19,C0035,Anjali,Female,37,Jaipur,Rajasthan,Mobile,Electronics,2,25000.0,10,45000.0,Cash,2.8
+1036,2025-02-14,C0036,Priya,Female,44,Mumbai,Maharashtra,Laptop,Electronics,5,55000.0,15,233750.0,Net Banking,4.3
+1037,2025-04-09,C0037,Karan,Female,33,Delhi,Delhi,Mobile,Electronics,3,25000.0,20,60000.0,Cash,2.5
+1038,2025-05-31,C0038,Amit,Male,44,Indore,Madhya Pradesh,Headphones,Electronics,4,2000.0,20,6400.0,Card,3.7
+1039,2025-05-12,C0039,Priya,Male,44,Bhopal,Madhya Pradesh,Shoes,Fashion,1,3000.0,10,2700.0,Net Banking,4.6
+1040,2025-03-19,C0040,Priya,Male,18,Delhi,Delhi,Headphones,Electronics,2,2000.0,15,3400.0,Card,3.2
+1041,2025-04-09,C0041,Amit,Male,21,Jaipur,Rajasthan,Laptop,Electronics,5,55000.0,20,220000.0,Net Banking,4.4
+1042,2025-06-13,C0042,Rohit,Female,21,Pune,Maharashtra,Headphones,Electronics,3,2000.0,10,5400.0,UPI,4.8
+1043,2025-02-25,C0043,Rahul,Male,57,Bhopal,Madhya Pradesh,Laptop,Electronics,2,55000.0,20,88000.0,Cash,4.4
+1044,2025-05-19,C0044,Sneha,Female,59,Pune,Maharashtra,Laptop,Electronics,2,55000.0,5,104500.0,Card,2.6
+1045,2025-04-11,C0045,Anjali,Male,18,Pune,Maharashtra,Laptop,Electronics,2,55000.0,20,88000.0,Net Banking,3.8
+1046,2025-05-23,C0046,Neha,Female,20,Mumbai,Maharashtra,Headphones,Electronics,1,2000.0,15,1700.0,Card,3.3
+1047,2025-03-23,C0047,Rahul,Female,48,Jaipur,Rajasthan,Shoes,Fashion,1,3000.0,10,2700.0,Net Banking,4.8
+1048,2025-04-07,C0048,Sneha,Male,19,Delhi,Delhi,Laptop,Electronics,2,55000.0,20,88000.0,Cash,3.4
+1049,2025-02-02,C0049,Pooja,Male,39,Delhi,Delhi,Shoes,Fashion,1,3000.0,20,2400.0,UPI,2.7
+1050,2025-01-22,C0050,Sneha,Male,21,Delhi,Delhi,Watch,Accessories,2,4500.0,20,7200.0,Card,3.4
+1052,2025-02-04,C0052,Amit,Male,38,Jaipur,Rajasthan,Shoes,Fashion,3,3000.0,15,7650.0,Cash,2.7
+1053,2025-01-15,C0053,Pooja,Female,36,Indore,Madhya Pradesh,Headphones,Electronics,2,2000.0,10,3600.0,UPI,4.4
+1054,2025-03-21,C0054,Sneha,Female,56,Delhi,Delhi,Watch,Accessories,5,4500.0,0,22500.0,Cash,2.8
+1055,2025-02-16,C0055,Vikas,Female,36,Indore,Madhya Pradesh,Rice,Grocery,3,1200.0,15,3060.0,UPI,3.4
+1056,2025-05-05,C0056,Rahul,Female,40,Bhopal,Madhya Pradesh,Laptop,Electronics,1,55000.0,10,49500.0,Net Banking,3.1
+1057,2025-02-01,C0057,Rohit,Male,54,Bhopal,Madhya Pradesh,Rice,Grocery,5,1200.0,15,5100.0,Card,4.3
+1058,2025-03-11,C0058,Rohit,Female,23,Bhopal,Madhya Pradesh,Shoes,Fashion,5,3000.0,5,14250.0,Card,2.6
+1059,2025-02-14,C0059,Sneha,Male,35,Pune,Maharashtra,Shoes,Fashion,4,3000.0,10,10800.0,UPI,3.0
+1060,2025-06-17,C0060,Vikas,Female,53,Indore,Madhya Pradesh,Mobile,Electronics,1,25000.0,0,25000.0,Net Banking,3.5
+1062,2025-05-02,C0062,Rahul,Female,34,Pune,Maharashtra,Laptop,Electronics,3,55000.0,15,140250.0,Card,3.6
+1063,2025-06-22,C0063,Rahul,Female,51,Pune,Maharashtra,Shoes,Fashion,4,3000.0,0,12000.0,Net Banking,2.5
+1064,2025-01-31,C0064,Sneha,Female,45,Pune,Maharashtra,Mobile,Electronics,3,25000.0,15,63750.0,UPI,3.3
+1065,2025-04-09,C0065,Vikas,Female,58,Jaipur,Rajasthan,Watch,Accessories,1,4500.0,15,3825.0,UPI,4.8
+1066,2025-02-16,C0066,Karan,Female,49,Bhopal,Madhya Pradesh,Watch,Accessories,2,4500.0,20,7200.0,Net Banking,3.1
+1067,2025-03-04,C0067,Pooja,Female,50,Jaipur,Rajasthan,Rice,Grocery,4,1200.0,10,4320.0,UPI,3.6
+1068,2025-03-04,C0068,Priya,Female,19,Bhopal,Madhya Pradesh,Rice,Grocery,3,1200.0,15,3060.0,Card,4.7
+1069,2025-05-09,C0069,Sneha,Male,57,Jaipur,Rajasthan,Rice,Grocery,5,1200.0,0,6000.0,Net Banking,3.8
+1070,2025-02-25,C0070,Sneha,Female,26,Indore,Madhya Pradesh,Shoes,Fashion,2,3000.0,20,4800.0,Card,3.2
+1071,2025-05-29,C0071,Pooja,Male,38,Mumbai,Maharashtra,Laptop,Fashion,5,3000.0,0,15000.0,Net Banking,2.9
+1072,2025-02-02,C0072,Rahul,Female,19,Bhopal,Madhya Pradesh,Laptop,Electronics,2,55000.0,20,88000.0,Net Banking,3.2
+1073,2025-03-21,C0073,Amit,Female,49,Indore,Madhya Pradesh,Watch,Accessories,2,4500.0,20,7200.0,UPI,3.8
+1074,2025-03-13,C0074,Rohit,Male,54,Pune,Maharashtra,Laptop,Electronics,1,55000.0,10,49500.0,Net Banking,4.6
+1075,2025-02-07,C0075,Priya,Male,28,Pune,Maharashtra,Shoes,Fashion,1,3000.0,15,2550.0,Card,3.5
+1076,2025-03-06,C0076,Sneha,Female,41,Indore,Madhya Pradesh,Rice,Grocery,1,1200.0,10,1080.0,Cash,4.7
+1077,2025-02-11,C0077,Rohit,Male,54,Bhopal,Madhya Pradesh,Laptop,Electronics,1,55000.0,20,44000.0,Net Banking,4.6
+1078,2025-02-16,C0078,Amit,Male,21,Jaipur,Rajasthan,Laptop,Electronics,5,55000.0,15,233750.0,UPI,3.6
+1079,2025-02-26,C0079,Vikas,Male,18,Bhopal,Madhya Pradesh,Rice,Grocery,5,1200.0,20,4800.0,UPI,2.9
+1080,2025-02-15,C0080,Pooja,Female,33,Pune,Maharashtra,Headphones,Electronics,3,2000.0,20,4800.0,Card,4.5
+1081,2025-06-29,C0081,Rohit,Male,39,Jaipur,Rajasthan,Watch,Accessories,4,4500.0,10,16200.0,Cash,3.0
+1082,2025-01-20,C0082,Rahul,Female,22,Delhi,Delhi,Watch,Accessories,5,4500.0,5,21375.0,Cash,4.1
+1083,2025-04-13,C0083,Anjali,Female,44,Indore,Madhya Pradesh,Mobile,Electronics,3,25000.0,15,63750.0,Cash,3.6
+1084,2025-03-08,C0084,Priya,Male,43,Pune,Maharashtra,Shoes,Fashion,4,3000.0,0,12000.0,Net Banking,2.5
+1085,2025-01-25,C0085,Neha,Male,54,Indore,Madhya Pradesh,Mobile,Electronics,3,25000.0,10,67500.0,UPI,4.2
+1086,2025-04-05,C0086,Amit,Female,60,Mumbai,Maharashtra,Mobile,Electronics,3,25000.0,15,63750.0,Net Banking,2.8
+1087,2025-01-12,C0087,Sneha,Female,60,Indore,Madhya Pradesh,Rice,Grocery,4,1200.0,20,3840.0,Net Banking,4.2
+1088,2025-04-03,C0088,Pooja,Female,31,Delhi,Delhi,Headphones,Electronics,1,2000.0,5,1900.0,Net Banking,3.4
+1089,2025-06-10,C0089,Rahul,Female,36,Jaipur,Rajasthan,Shoes,Fashion,4,3000.0,0,12000.0,Net Banking,3.5
+1090,2025-01-02,C0090,Rahul,Male,60,Bhopal,Madhya Pradesh,Laptop,Electronics,2,55000.0,10,99000.0,Cash,4.3
+1091,2025-04-28,C0091,Rahul,Female,47,Mumbai,Maharashtra,Laptop,Electronics,4,55000.0,15,187000.0,Cash,4.7
+1092,2025-04-27,C0092,Priya,Female,54,Delhi,Delhi,Watch,Accessories,2,4500.0,20,7200.0,UPI,3.8
+1093,2025-05-31,C0093,Pooja,Female,55,Mumbai,Maharashtra,Mobile,Electronics,1,25000.0,20,20000.0,Cash,3.6
+1094,2025-04-16,C0094,Rahul,Male,50,Mumbai,Maharashtra,Laptop,Electronics,4,55000.0,20,176000.0,Cash,2.5
+1095,2025-04-17,C0095,Rahul,Male,40,Jaipur,Rajasthan,Rice,Grocery,5,1200.0,15,5100.0,Cash,4.5
+1096,2025-04-17,C0096,Anjali,Male,39,Bhopal,Madhya Pradesh,Laptop,Electronics,4,55000.0,10,198000.0,Cash,2.5
+1097,2025-03-17,C0097,Pooja,Female,30,Delhi,Delhi,Mobile,Electronics,3,25000.0,0,75000.0,Cash,4.9
+1098,2025-02-11,C0098,Rahul,Female,22,Jaipur,Rajasthan,Laptop,Electronics,2,55000.0,0,110000.0,UPI,3.6
+1099,2025-04-09,C0099,Rahul,Male,52,Mumbai,Maharashtra,Shoes,Fashion,1,3000.0,0,3000.0,Net Banking,4.4
+1100,2025-04-28,C0100,Sneha,Male,56,Jaipur,Rajasthan,Shoes,Fashion,4,3000.0,10,10800.0,UPI,2.8
+1101,2025-06-08,C0101,Anjali,Female,30,Jaipur,Rajasthan,Mobile,Electronics,1,25000.0,0,25000.0,UPI,3.4
+1102,2025-01-28,C0102,Pooja,Female,36,Delhi,Delhi,Mobile,Electronics,1,25000.0,5,23750.0,Card,4.5
+1103,2025-02-09,C0103,Amit,Male,37,Pune,Maharashtra,Shoes,Fashion,3,3000.0,20,7200.0,UPI,4.3
+1104,2025-03-15,C0104,Rahul,Male,27,Mumbai,Maharashtra,Watch,Accessories,3,4500.0,20,10800.0,Cash,2.8
+1105,2025-04-07,C0105,Amit,Female,32,Indore,Madhya Pradesh,Mobile,Electronics,1,25000.0,5,23750.0,Cash,4.9
+1106,2025-06-04,C0106,Neha,Male,34,Pune,Maharashtra,Mobile,Electronics,1,25000.0,0,25000.0,UPI,3.7
+1107,2025-01-09,C0107,Neha,Male,55,Indore,Madhya Pradesh,Rice,Grocery,4,1200.0,5,4560.0,Net Banking,2.7
+1108,2025-04-29,C0108,Sneha,Male,27,Jaipur,Rajasthan,Laptop,Electronics,4,55000.0,15,187000.0,UPI,4.1
+1109,2025-01-23,C0109,Sneha,Male,31,Indore,Madhya Pradesh,Laptop,Electronics,1,55000.0,15,46750.0,UPI,3.7
+1110,2025-03-04,C0110,Rahul,Female,38,Indore,Madhya Pradesh,Shoes,Fashion,1,3000.0,20,2400.0,Net Banking,4.7
+1111,2025-03-29,C0111,Rahul,Male,50,Indore,Madhya Pradesh,Headphones,Electronics,2,2000.0,10,3600.0,UPI,2.7
+1112,2025-02-17,C0112,Sneha,Female,18,Delhi,Delhi,Headphones,Electronics,3,2000.0,5,5700.0,Cash,2.8
+1113,2025-03-21,C0113,Anjali,Female,50,Bhopal,Madhya Pradesh,Headphones,Electronics,1,2000.0,5,1900.0,UPI,2.5
+1114,2025-04-15,C0114,Vikas,Male,54,Delhi,Delhi,Headphones,Electronics,5,2000.0,10,9000.0,Cash,3.6
+1115,2025-04-11,C0115,Sneha,Female,50,Mumbai,Maharashtra,Laptop,Electronics,3,55000.0,15,140250.0,Net Banking,3.1
+1116,2025-04-10,C0116,Amit,Female,21,Mumbai,Maharashtra,Watch,Accessories,4,4500.0,10,16200.0,Cash,3.3
+1117,2025-01-17,C0117,Sneha,Male,32,Mumbai,Maharashtra,Rice,Grocery,5,1200.0,5,5700.0,Net Banking,3.0
+1118,2025-04-11,C0118,Sneha,Male,26,Mumbai,Maharashtra,Headphones,Electronics,3,2000.0,0,6000.0,Cash,3.7
+1119,2025-02-26,C0119,Sneha,Female,22,Pune,Maharashtra,Rice,Grocery,1,1200.0,10,1080.0,Cash,4.5
+1120,2025-04-05,C0120,Pooja,Female,58,Mumbai,Maharashtra,Watch,Accessories,3,4500.0,5,12825.0,Cash,2.6
+1121,2025-05-15,C0121,Vikas,Male,23,Bhopal,Madhya Pradesh,Shoes,Fashion,4,3000.0,15,10200.0,Cash,2.8
+1122,2025-05-08,C0122,Vikas,Female,37,Mumbai,Maharashtra,Rice,Grocery,1,1200.0,0,1200.0,Net Banking,3.4
+1123,2025-01-25,C0123,Neha,Male,39,Mumbai,Maharashtra,Headphones,Electronics,3,2000.0,0,6000.0,Net Banking,4.8
+1124,2025-06-04,C0124,Vikas,Female,30,Bhopal,Madhya Pradesh,Rice,Grocery,3,1200.0,10,3240.0,Net Banking,2.7
+1125,2025-01-31,C0125,Priya,Male,49,Indore,Madhya Pradesh,Laptop,Electronics,4,55000.0,0,220000.0,UPI,3.4
+1126,2025-04-06,C0126,Anjali,Female,26,Mumbai,Maharashtra,Mobile,Electronics,2,25000.0,20,40000.0,Cash,3.3
+1127,2025-06-02,C0127,Vikas,Female,25,Delhi,Delhi,Watch,Accessories,4,4500.0,0,18000.0,Net Banking,3.9
+1128,2025-02-15,C0128,Sneha,Male,33,Bhopal,Madhya Pradesh,Mobile,Electronics,3,25000.0,10,67500.0,Card,4.3
+1129,2025-03-05,C0129,Pooja,Female,30,Bhopal,Madhya Pradesh,Mobile,Electronics,4,25000.0,5,95000.0,UPI,4.3
+1130,2025-01-21,C0130,Priya,Male,60,Jaipur,Rajasthan,Mobile,Electronics,3,25000.0,15,63750.0,Card,4.5
+1131,2025-03-12,C0131,Pooja,Male,36,Mumbai,Maharashtra,Shoes,Fashion,3,3000.0,20,7200.0,Net Banking,3.2
+1132,2025-05-01,C0132,Sneha,Male,31,Pune,Maharashtra,Laptop,Electronics,2,55000.0,5,104500.0,UPI,2.8
+1133,2025-03-22,C0133,Vikas,Female,51,Indore,Madhya Pradesh,Rice,Grocery,5,1200.0,0,6000.0,Card,2.6
+1134,2025-03-15,C0134,Amit,Male,22,Jaipur,Rajasthan,Rice,Grocery,1,1200.0,15,1020.0,Net Banking,3.5
+1135,2025-04-25,C0135,Amit,Female,33,Mumbai,Maharashtra,Shoes,Fashion,3,3000.0,15,7650.0,UPI,4.5
+1136,2025-06-17,C0136,Rahul,Male,29,Pune,Maharashtra,Rice,Grocery,1,1200.0,0,1200.0,Card,2.7
+1137,2025-03-08,C0137,Rohit,Female,53,Mumbai,Maharashtra,Headphones,Electronics,3,2000.0,0,6000.0,Net Banking,4.1
+1138,2025-04-29,C0138,Rahul,Female,54,Bhopal,Madhya Pradesh,Shoes,Fashion,1,3000.0,15,2550.0,Net Banking,2.8
+1139,2025-03-17,C0139,Pooja,Male,42,Bhopal,Madhya Pradesh,Shoes,Fashion,2,3000.0,10,5400.0,Net Banking,4.7
+1140,2025-05-31,C0140,Rahul,Female,60,Mumbai,Maharashtra,Laptop,Electronics,3,55000.0,20,132000.0,UPI,2.6
+1141,2025-04-02,C0141,Amit,Female,24,Pune,Maharashtra,Shoes,Fashion,4,3000.0,10,10800.0,Cash,3.8
+1142,2025-02-08,C0142,Karan,Female,42,Jaipur,Rajasthan,Laptop,Electronics,4,55000.0,0,220000.0,UPI,3.3
+1143,2025-06-29,C0143,Rahul,Male,22,Bhopal,Madhya Pradesh,Headphones,Electronics,5,2000.0,15,8500.0,Cash,3.7
+1144,2025-06-06,C0144,Rohit,Female,22,Mumbai,Maharashtra,Headphones,Electronics,3,2000.0,5,5700.0,Cash,3.7
+1145,2025-05-09,C0145,Rahul,Male,22,Delhi,Delhi,Watch,Accessories,5,4500.0,0,22500.0,Net Banking,4.5
+1146,2025-01-14,C0146,Neha,Male,32,Bhopal,Madhya Pradesh,Watch,Accessories,1,4500.0,5,4275.0,Cash,3.7
+1147,2025-06-19,C0147,Neha,Male,35,Jaipur,Rajasthan,Headphones,Electronics,2,2000.0,0,4000.0,UPI,4.6
+1148,2025-04-19,C0148,Amit,Male,27,Jaipur,Rajasthan,Rice,Grocery,1,1200.0,20,960.0,Net Banking,3.6
+1149,2025-05-29,C0149,Pooja,Male,32,Bhopal,Madhya Pradesh,Rice,Grocery,2,1200.0,20,1920.0,Net Banking,4.1
+1150,2025-01-12,C0150,Rohit,Female,28,Jaipur,Rajasthan,Headphones,Electronics,4,2000.0,15,6800.0,UPI,3.0
+1151,2025-06-21,C0151,Neha,Female,60,Bhopal,Madhya Pradesh,Laptop,Electronics,3,55000.0,0,165000.0,Card,3.8
+1152,2025-01-24,C0152,Rohit,Female,19,Jaipur,Rajasthan,Headphones,Electronics,1,2000.0,5,1900.0,Cash,3.3
+1153,2025-03-02,C0153,Vikas,Male,46,Bhopal,Madhya Pradesh,Rice,Grocery,1,1200.0,20,960.0,Cash,4.7
+1154,2025-03-15,C0154,Sneha,Female,29,Jaipur,Rajasthan,Watch,Accessories,1,4500.0,15,3825.0,Cash,4.6
+1155,2025-02-15,C0155,Rohit,Female,18,Jaipur,Rajasthan,Rice,Grocery,5,1200.0,10,5400.0,Net Banking,3.9
+1156,2025-03-03,C0156,Rohit,Male,20,Mumbai,Maharashtra,Shoes,Fashion,1,3000.0,15,2550.0,Net Banking,3.6
+1157,2025-02-08,C0157,Rohit,Female,43,Delhi,Delhi,Watch,Accessories,5,4500.0,10,20250.0,Card,2.8
+1158,2025-04-13,C0158,Rohit,Male,19,Pune,Maharashtra,Rice,Grocery,4,1200.0,15,4080.0,Cash,4.2
+1159,2025-01-08,C0159,Rohit,Female,24,Mumbai,Maharashtra,Rice,Grocery,3,1200.0,20,2880.0,UPI,4.3
+1160,2025-04-08,C0160,Anjali,Male,47,Indore,Madhya Pradesh,Watch,Accessories,1,4500.0,20,3600.0,UPI,3.3
+1161,2025-04-07,C0161,Vikas,Female,30,Bhopal,Madhya Pradesh,Rice,Grocery,3,1200.0,20,2880.0,Cash,4.9
+1162,2025-06-21,C0162,Anjali,Male,22,Pune,Maharashtra,Mobile,Electronics,3,25000.0,5,71250.0,UPI,2.6
+1163,2025-05-15,C0163,Priya,Female,18,Pune,Maharashtra,Mobile,Electronics,3,25000.0,0,75000.0,Cash,3.7
+1164,2025-05-28,C0164,Priya,Male,50,Pune,Maharashtra,Rice,Grocery,3,1200.0,15,3060.0,Net Banking,4.6
+1165,2025-04-18,C0165,Rohit,Male,58,Mumbai,Maharashtra,Watch,Accessories,1,4500.0,5,4275.0,Net Banking,4.0
+1166,2025-04-23,C0166,Priya,Female,26,Bhopal,Madhya Pradesh,Shoes,Fashion,3,3000.0,0,9000.0,UPI,2.5
+1167,2025-02-16,C0167,Anjali,Male,41,Bhopal,Madhya Pradesh,Watch,Accessories,4,4500.0,0,18000.0,Cash,4.7
+1168,2025-03-26,C0168,Karan,Male,23,Indore,Madhya Pradesh,Headphones,Electronics,5,2000.0,10,9000.0,Cash,3.9
+1169,2025-06-21,C0169,Rohit,Female,18,Bhopal,Madhya Pradesh,Shoes,Fashion,1,3000.0,20,2400.0,Net Banking,4.8
+1170,2025-06-19,C0170,Anjali,Male,31,Pune,Maharashtra,Rice,Grocery,4,1200.0,10,4320.0,UPI,4.3
+1171,2025-06-23,C0171,Priya,Male,34,Jaipur,Rajasthan,Headphones,Electronics,3,2000.0,0,6000.0,Net Banking,4.2
+1172,2025-06-06,C0172,Vikas,Female,49,Jaipur,Rajasthan,Watch,Accessories,2,4500.0,15,7650.0,Cash,2.9
+1173,2025-06-23,C0173,Rohit,Male,45,Indore,Madhya Pradesh,Shoes,Fashion,1,3000.0,20,2400.0,Cash,4.4
+1174,2025-04-07,C0174,Pooja,Female,24,Indore,Madhya Pradesh,Mobile,Electronics,5,25000.0,10,112500.0,Cash,3.3
+1175,2025-01-17,C0175,Rahul,Female,36,Indore,Madhya Pradesh,Watch,Accessories,2,4500.0,0,9000.0,UPI,2.7
+1176,2025-01-19,C0176,Karan,Male,37,Indore,Madhya Pradesh,Laptop,Electronics,1,55000.0,0,55000.0,UPI,3.6
+1177,2025-03-12,C0177,Neha,Male,59,Jaipur,Rajasthan,Headphones,Electronics,2,2000.0,15,3400.0,Cash,4.0
+1178,2025-01-15,C0178,Sneha,Female,19,Bhopal,Madhya Pradesh,Rice,Grocery,2,1200.0,5,2280.0,Net Banking,3.9
+1179,2025-05-18,C0179,Karan,Female,43,Jaipur,Rajasthan,Headphones,Electronics,1,2000.0,15,1700.0,Net Banking,3.6
+1180,2025-03-10,C0180,Pooja,Male,36,Bhopal,Madhya Pradesh,Headphones,Electronics,4,2000.0,15,6800.0,Cash,4.1
+1181,2025-03-12,C0181,Amit,Female,45,Bhopal,Madhya Pradesh,Mobile,Electronics,3,25000.0,20,60000.0,Card,3.4
+1182,2025-03-03,C0182,Vikas,Female,57,Bhopal,Madhya Pradesh,Laptop,Electronics,1,55000.0,15,46750.0,Card,3.9
+1183,2025-01-10,C0183,Vikas,Female,21,Bhopal,Madhya Pradesh,Mobile,Electronics,4,25000.0,20,80000.0,UPI,3.3
+1184,2025-02-13,C0184,Vikas,Male,41,Bhopal,Madhya Pradesh,Watch,Accessories,1,4500.0,5,4275.0,Net Banking,4.8
+1185,2025-01-18,C0185,Rahul,Male,25,Mumbai,Maharashtra,Watch,Accessories,2,4500.0,15,7650.0,UPI,3.0
+1186,2025-03-22,C0186,Neha,Male,44,Mumbai,Maharashtra,Watch,Accessories,3,4500.0,0,13500.0,UPI,3.1
+1187,2025-05-17,C0187,Vikas,Male,46,Mumbai,Maharashtra,Rice,Grocery,5,1200.0,10,5400.0,Net Banking,3.6
+1188,2025-03-21,C0188,Rahul,Female,44,Bhopal,Madhya Pradesh,Mobile,Electronics,2,25000.0,10,45000.0,UPI,2.9
+1189,2025-06-19,C0189,Neha,Male,56,Jaipur,Rajasthan,Headphones,Electronics,3,2000.0,20,4800.0,UPI,3.1
+1190,2025-03-20,C0190,Vikas,Male,51,Bhopal,Madhya Pradesh,Headphones,Electronics,1,2000.0,0,2000.0,Cash,4.9
+1191,2025-02-19,C0191,Pooja,Male,40,Bhopal,Madhya Pradesh,Mobile,Electronics,4,25000.0,15,85000.0,Net Banking,4.6
+1192,2025-05-27,C0192,Neha,Female,34,Pune,Maharashtra,Headphones,Electronics,4,2000.0,15,6800.0,Net Banking,3.6
+1193,2025-04-17,C0193,Neha,Male,59,Jaipur,Rajasthan,Headphones,Electronics,2,2000.0,0,4000.0,Net Banking,4.6
+1194,2025-02-05,C0194,Rohit,Male,35,Indore,Madhya Pradesh,Watch,Accessories,5,4500.0,10,20250.0,Card,4.9
+1195,2025-02-28,C0195,Priya,Female,25,Pune,Maharashtra,Mobile,Electronics,5,25000.0,0,125000.0,UPI,3.5
+1196,2025-04-02,C0196,Sneha,Male,60,Delhi,Delhi,Laptop,Electronics,1,55000.0,20,44000.0,Cash,3.4
+1197,2025-01-31,C0197,Anjali,Female,30,Jaipur,Rajasthan,Headphones,Electronics,3,2000.0,20,4800.0,UPI,4.6
+1198,2025-02-16,C0198,Vikas,Female,60,Mumbai,Maharashtra,Rice,Grocery,5,1200.0,20,4800.0,Cash,4.7
+1199,2025-02-25,C0199,Sneha,Female,29,Mumbai,Maharashtra,Rice,Grocery,1,1200.0,0,1200.0,Cash,3.3
+1200,2025-02-18,C0200,Priya,Female,56,Jaipur,Rajasthan,Watch,Accessories,5,4500.0,20,18000.0,Cash,5.0
+1201,2025-04-04,C0201,Priya,Male,45,Pune,Maharashtra,Headphones,Electronics,3,2000.0,10,5400.0,Card,3.9
+1202,2025-06-20,C0202,Pooja,Male,42,Pune,Maharashtra,Mobile,Electronics,2,25000.0,10,45000.0,UPI,2.6
+1203,2025-05-20,C0203,Neha,Female,48,Indore,Madhya Pradesh,Watch,Accessories,3,4500.0,0,13500.0,Cash,5.0
+1204,2025-06-03,C0204,Anjali,Female,54,Bhopal,Madhya Pradesh,Laptop,Electronics,1,55000.0,0,55000.0,UPI,2.8
+1205,2025-02-11,C0205,Anjali,Male,44,Jaipur,Rajasthan,Shoes,Fashion,5,3000.0,5,14250.0,Net Banking,4.3
+1206,2025-01-06,C0206,Pooja,Female,52,Pune,Maharashtra,Mobile,Electronics,2,25000.0,5,47500.0,Net Banking,4.7
+1207,2025-03-22,C0207,Priya,Female,37,Pune,Maharashtra,Laptop,Electronics,1,55000.0,20,44000.0,UPI,4.7
+1208,2025-06-22,C0208,Rohit,Male,44,Jaipur,Rajasthan,Rice,Grocery,5,1200.0,10,5400.0,Card,2.8
+1209,2025-03-23,C0209,Sneha,Female,54,Indore,Madhya Pradesh,Rice,Grocery,4,1200.0,15,4080.0,Cash,2.8
+1210,2025-05-12,C0210,Priya,Female,23,Mumbai,Maharashtra,Mobile,Electronics,3,25000.0,0,75000.0,UPI,3.8
+1211,2025-01-11,C0211,Vikas,Male,42,Bhopal,Madhya Pradesh,Headphones,Electronics,4,2000.0,20,6400.0,Card,3.9
+1212,2025-02-08,C0212,Rahul,Male,40,Bhopal,Madhya Pradesh,Shoes,Fashion,1,3000.0,20,2400.0,Cash,3.4
+1213,2025-02-15,C0213,Amit,Female,47,Jaipur,Rajasthan,Mobile,Electronics,1,25000.0,5,23750.0,Card,3.8
+1214,2025-04-12,C0214,Neha,Male,58,Indore,Madhya Pradesh,Rice,Grocery,2,1200.0,20,1920.0,Net Banking,2.7
+1215,2025-01-28,C0215,Karan,Female,37,Indore,Madhya Pradesh,Laptop,Electronics,2,55000.0,20,88000.0,Cash,4.4
+1216,2025-05-21,C0216,Vikas,Male,29,Delhi,Delhi,Watch,Accessories,5,4500.0,15,19125.0,Net Banking,2.8
+1217,2025-05-10,C0217,Sneha,Male,52,Indore,Madhya Pradesh,Laptop,Electronics,5,55000.0,0,275000.0,UPI,2.6
+1218,2025-03-27,C0218,Pooja,Female,37,Delhi,Delhi,Rice,Grocery,3,1200.0,20,2880.0,Cash,3.7
+1219,2025-03-07,C0219,Neha,Female,46,Mumbai,Maharashtra,Headphones,Electronics,2,2000.0,10,3600.0,UPI,2.6
+1220,2025-02-14,C0220,Karan,Female,49,Indore,Madhya Pradesh,Shoes,Fashion,2,3000.0,15,5100.0,Net Banking,3.1
+1221,2025-03-18,C0221,Rahul,Male,46,Mumbai,Maharashtra,Mobile,Electronics,5,25000.0,5,118750.0,Cash,3.1
+1222,2025-03-22,C0222,Neha,Male,38,Delhi,Delhi,Shoes,Fashion,2,3000.0,15,5100.0,UPI,4.3
+1223,2025-01-15,C0223,Pooja,Male,37,Mumbai,Maharashtra,Mobile,Electronics,1,25000.0,0,25000.0,Cash,3.9
+1224,2025-05-22,C0224,Anjali,Male,26,Delhi,Delhi,Laptop,Electronics,4,55000.0,15,187000.0,UPI,3.8
+1225,2025-05-18,C0225,Neha,Male,37,Pune,Maharashtra,Watch,Accessories,3,4500.0,10,12150.0,Cash,3.6
+1226,2025-06-25,C0226,Sneha,Male,31,Jaipur,Rajasthan,Watch,Accessories,5,4500.0,10,20250.0,Net Banking,3.9
+1227,2025-04-22,C0227,Priya,Male,53,Delhi,Delhi,Laptop,Electronics,2,55000.0,10,99000.0,Net Banking,3.0
+1228,2025-01-31,C0228,Anjali,Female,18,Jaipur,Rajasthan,Rice,Grocery,1,1200.0,20,960.0,Cash,3.8
+1229,2025-01-28,C0229,Pooja,Male,18,Jaipur,Rajasthan,Rice,Grocery,3,1200.0,15,3060.0,Cash,3.0
+1230,2025-05-24,C0230,Rohit,Female,36,Pune,Maharashtra,Laptop,Electronics,5,55000.0,0,275000.0,UPI,3.0
+1231,2025-01-16,C0231,Rahul,Male,24,Delhi,Delhi,Shoes,Fashion,2,3000.0,15,5100.0,Cash,2.5
+1232,2025-01-14,C0232,Vikas,Female,32,Jaipur,Rajasthan,Laptop,Electronics,3,55000.0,5,156750.0,Net Banking,3.0
+1233,2025-03-12,C0233,Rohit,Female,46,Delhi,Delhi,Rice,Grocery,5,1200.0,20,4800.0,Cash,3.6
+1234,2025-04-30,C0234,Vikas,Male,39,Jaipur,Rajasthan,Rice,Grocery,4,1200.0,10,4320.0,Card,2.9
+1235,2025-06-07,C0235,Neha,Female,60,Jaipur,Rajasthan,Mobile,Electronics,2,25000.0,0,50000.0,Cash,3.1
+1236,2025-04-25,C0236,Amit,Female,19,Pune,Maharashtra,Mobile,Electronics,5,25000.0,15,106250.0,UPI,5.0
+1237,2025-06-13,C0237,Priya,Male,28,Bhopal,Madhya Pradesh,Rice,Grocery,4,1200.0,15,4080.0,Card,4.6
+1238,2025-05-15,C0238,Vikas,Female,53,Bhopal,Madhya Pradesh,Rice,Grocery,4,1200.0,0,4800.0,UPI,4.5
+1239,2025-02-10,C0239,Amit,Male,23,Jaipur,Rajasthan,Laptop,Electronics,2,55000.0,15,93500.0,Cash,3.6
+1240,2025-03-11,C0240,Rahul,Female,30,Bhopal,Madhya Pradesh,Watch,Accessories,3,4500.0,15,11475.0,Cash,3.4
+1241,2025-03-08,C0241,Priya,Female,35,Jaipur,Rajasthan,Watch,Accessories,5,4500.0,5,21375.0,Net Banking,3.6
+1242,2025-03-25,C0242,Rahul,Female,28,Pune,Maharashtra,Headphones,Electronics,5,2000.0,5,9500.0,UPI,2.9
+1243,2025-06-30,C0243,Amit,Male,57,Mumbai,Maharashtra,Mobile,Electronics,1,25000.0,10,22500.0,UPI,4.5
+1244,2025-03-18,C0244,Karan,Male,51,Bhopal,Madhya Pradesh,Headphones,Electronics,1,2000.0,20,1600.0,Card,3.8
+1245,2025-02-07,C0245,Neha,Male,47,Bhopal,Madhya Pradesh,Mobile,Electronics,2,25000.0,20,40000.0,UPI,3.4
+1246,2025-01-03,C0246,Rahul,Female,49,Pune,Maharashtra,Mobile,Electronics,1,25000.0,0,25000.0,UPI,3.9
+1247,2025-02-16,C0247,Karan,Female,37,Jaipur,Rajasthan,Mobile,Electronics,4,25000.0,20,80000.0,UPI,2.8
+1248,2025-01-11,C0248,Amit,Female,47,Bhopal,Madhya Pradesh,Mobile,Electronics,4,25000.0,5,95000.0,Cash,4.2
+1249,2025-03-13,C0249,Karan,Male,54,Indore,Madhya Pradesh,Shoes,Fashion,5,3000.0,20,12000.0,UPI,4.8
+1250,2025-02-12,C0250,Vikas,Male,60,Bhopal,Madhya Pradesh,Shoes,Fashion,1,3000.0,15,2550.0,Net Banking,3.1
+1251,2025-05-08,C0251,Priya,Male,50,Pune,Maharashtra,Watch,Accessories,1,4500.0,20,3600.0,Card,4.8
+1252,2025-03-15,C0252,Neha,Male,30,Mumbai,Maharashtra,Headphones,Electronics,3,2000.0,10,5400.0,Net Banking,4.0
+1253,2025-01-29,C0253,Amit,Female,19,Mumbai,Maharashtra,Shoes,Fashion,3,3000.0,0,9000.0,Net Banking,4.4
+1254,2025-05-04,C0254,Anjali,Female,22,Delhi,Delhi,Rice,Grocery,3,1200.0,15,3060.0,UPI,3.7
+1255,2025-01-09,C0255,Priya,Female,47,Bhopal,Madhya Pradesh,Mobile,Electronics,3,25000.0,15,63750.0,UPI,2.9
+1256,2025-04-02,C0256,Pooja,Male,22,Bhopal,Madhya Pradesh,Watch,Accessories,3,4500.0,10,12150.0,Net Banking,4.8
+1257,2025-01-24,C0257,Pooja,Female,24,Jaipur,Rajasthan,Laptop,Electronics,2,55000.0,0,110000.0,Cash,4.0
+1258,2025-04-27,C0258,Sneha,Female,46,Mumbai,Maharashtra,Mobile,Electronics,4,25000.0,20,80000.0,Cash,4.0
+1259,2025-05-17,C0259,Rohit,Female,26,Bhopal,Madhya Pradesh,Watch,Accessories,2,4500.0,20,7200.0,Cash,4.2
+1260,2025-04-01,C0260,Neha,Male,44,Mumbai,Maharashtra,Headphones,Electronics,5,2000.0,15,8500.0,Card,2.6
+1261,2025-04-11,C0261,Karan,Male,47,Jaipur,Rajasthan,Watch,Accessories,3,4500.0,5,12825.0,UPI,3.0
+1262,2025-04-27,C0262,Karan,Female,19,Indore,Madhya Pradesh,Watch,Accessories,5,4500.0,15,19125.0,Net Banking,2.9
+1263,2025-01-11,C0263,Pooja,Female,19,Bhopal,Madhya Pradesh,Laptop,Electronics,4,55000.0,20,176000.0,Card,3.5
+1264,2025-05-07,C0264,Sneha,Female,56,Pune,Maharashtra,Headphones,Electronics,2,2000.0,0,4000.0,Card,2.7
+1265,2025-03-17,C0265,Sneha,Female,36,Pune,Maharashtra,Shoes,Fashion,5,3000.0,0,15000.0,Card,3.9
+1266,2025-05-16,C0266,Vikas,Male,45,Delhi,Delhi,Watch,Accessories,3,4500.0,20,10800.0,Net Banking,4.0
+1267,2025-01-09,C0267,Neha,Male,59,Indore,Madhya Pradesh,Mobile,Electronics,1,25000.0,0,25000.0,Card,3.6
+1268,2025-05-01,C0268,Neha,Male,50,Pune,Maharashtra,Rice,Grocery,5,1200.0,5,5700.0,Net Banking,4.9
+1269,2025-03-11,C0269,Priya,Female,26,Bhopal,Madhya Pradesh,Shoes,Fashion,4,3000.0,10,10800.0,UPI,4.9
+1270,2025-01-29,C0270,Pooja,Male,54,Delhi,Delhi,Laptop,Electronics,2,55000.0,15,93500.0,UPI,4.9
+1271,2025-03-15,C0271,Amit,Male,28,Pune,Maharashtra,Laptop,Electronics,5,55000.0,20,220000.0,Net Banking,4.3
+1272,2025-04-21,C0272,Sneha,Male,29,Mumbai,Maharashtra,Laptop,Electronics,1,55000.0,10,49500.0,Net Banking,3.0
+1273,2025-04-14,C0273,Rahul,Male,23,Mumbai,Maharashtra,Headphones,Electronics,4,2000.0,20,6400.0,Net Banking,4.2
+1274,2025-03-12,C0274,Neha,Female,25,Delhi,Delhi,Watch,Accessories,2,4500.0,0,9000.0,Card,2.8
+1275,2025-01-18,C0275,Rahul,Male,45,Bhopal,Madhya Pradesh,Shoes,Fashion,1,3000.0,10,2700.0,Card,3.8
+1276,2025-02-10,C0276,Anjali,Female,38,Mumbai,Maharashtra,Rice,Grocery,1,1200.0,20,960.0,UPI,3.2
+1277,2025-01-21,C0277,Sneha,Male,29,Pune,Maharashtra,Shoes,Fashion,5,3000.0,5,14250.0,Card,4.5
+1278,2025-05-25,C0278,Rohit,Male,20,Jaipur,Rajasthan,Shoes,Fashion,3,3000.0,0,9000.0,UPI,4.2
+1279,2025-04-13,C0279,Sneha,Female,40,Indore,Madhya Pradesh,Shoes,Fashion,4,3000.0,0,12000.0,UPI,2.5
+1280,2025-01-10,C0280,Pooja,Male,57,Mumbai,Maharashtra,Rice,Grocery,3,1200.0,15,3060.0,Net Banking,2.6
+1281,2025-03-01,C0281,Sneha,Female,60,Indore,Madhya Pradesh,Laptop,Electronics,2,55000.0,5,104500.0,UPI,4.4
+1282,2025-01-21,C0282,Sneha,Female,49,Bhopal,Madhya Pradesh,Rice,Grocery,4,1200.0,10,4320.0,Card,3.8
+1283,2025-04-17,C0283,Pooja,Female,59,Indore,Madhya Pradesh,Rice,Grocery,1,1200.0,5,1140.0,Card,3.9
+1284,2025-02-13,C0284,Anjali,Male,59,Mumbai,Maharashtra,Laptop,Electronics,3,55000.0,20,132000.0,Cash,2.7
+1285,2025-05-04,C0285,Karan,Male,53,Indore,Madhya Pradesh,Headphones,Electronics,3,2000.0,0,6000.0,Net Banking,4.9
+1286,2025-03-07,C0286,Anjali,Male,25,Indore,Madhya Pradesh,Mobile,Electronics,3,25000.0,15,63750.0,Cash,3.2
+1287,2025-05-05,C0287,Priya,Male,23,Pune,Maharashtra,Headphones,Electronics,4,2000.0,5,7600.0,Cash,4.5
+1288,2025-05-10,C0288,Sneha,Male,28,Pune,Maharashtra,Watch,Accessories,4,4500.0,15,15300.0,UPI,4.5
+1289,2025-02-01,C0289,Rahul,Male,44,Jaipur,Rajasthan,Shoes,Fashion,3,3000.0,10,8100.0,Net Banking,4.5
+1290,2025-03-30,C0290,Karan,Female,59,Mumbai,Maharashtra,Rice,Grocery,4,1200.0,10,4320.0,Cash,3.8
+1291,2025-01-11,C0291,Rohit,Male,48,Mumbai,Maharashtra,Laptop,Electronics,2,55000.0,20,88000.0,UPI,3.7
+1292,2025-06-14,C0292,Karan,Female,25,Pune,Maharashtra,Watch,Accessories,4,4500.0,20,14400.0,Card,4.5
+1293,2025-04-30,C0293,Priya,Male,29,Pune,Maharashtra,Laptop,Electronics,3,55000.0,0,165000.0,Card,4.0
+1294,2025-03-03,C0294,Sneha,Female,52,Delhi,Delhi,Rice,Grocery,5,1200.0,15,5100.0,Cash,4.7
+1295,2025-03-19,C0295,Anjali,Male,30,Indore,Madhya Pradesh,Mobile,Electronics,2,25000.0,5,47500.0,Cash,4.3
+1296,2025-04-24,C0296,Rahul,Female,52,Mumbai,Maharashtra,Mobile,Electronics,5,25000.0,0,125000.0,Card,4.4
+1297,2025-06-08,C0297,Anjali,Male,56,Delhi,Delhi,Mobile,Electronics,5,25000.0,5,118750.0,Net Banking,4.1
+1298,2025-03-03,C0298,Vikas,Female,21,Indore,Madhya Pradesh,Watch,Accessories,5,4500.0,20,18000.0,Card,3.4
+1299,2025-02-18,C0299,Anjali,Male,33,Delhi,Delhi,Watch,Accessories,4,4500.0,20,14400.0,Net Banking,3.2
+1300,2025-05-21,C0300,Karan,Male,32,Bhopal,Madhya Pradesh,Laptop,Electronics,5,55000.0,15,233750.0,Net Banking,2.5
+1301,2025-04-15,C0301,Amit,Female,22,Delhi,Delhi,Watch,Accessories,4,4500.0,10,16200.0,Net Banking,3.7
+1302,2025-01-30,C0302,Neha,Male,47,Bhopal,Madhya Pradesh,Watch,Accessories,2,4500.0,5,8550.0,UPI,3.7
+1303,2025-03-26,C0303,Amit,Male,54,Mumbai,Maharashtra,Laptop,Electronics,1,55000.0,15,46750.0,Card,4.1
+1304,2025-06-04,C0304,Sneha,Female,42,Pune,Maharashtra,Shoes,Fashion,3,3000.0,5,8550.0,Card,3.0
+1305,2025-05-12,C0305,Karan,Female,35,Delhi,Delhi,Rice,Grocery,2,1200.0,20,1920.0,Card,3.3
+1306,2025-04-14,C0306,Pooja,Female,48,Delhi,Delhi,Mobile,Electronics,3,25000.0,20,60000.0,UPI,3.1
+1307,2025-04-02,C0307,Rahul,Male,49,Delhi,Delhi,Shoes,Fashion,3,3000.0,10,8100.0,Net Banking,4.4
+1308,2025-05-18,C0308,Vikas,Male,57,Jaipur,Rajasthan,Watch,Accessories,1,4500.0,10,4050.0,Cash,3.9
+1309,2025-01-04,C0309,Neha,Female,42,Jaipur,Rajasthan,Rice,Grocery,5,1200.0,0,6000.0,Card,3.3
+1310,2025-03-31,C0310,Neha,Female,60,Bhopal,Madhya Pradesh,Watch,Accessories,1,4500.0,10,4050.0,Card,2.6
+1311,2025-06-16,C0311,Vikas,Female,43,Delhi,Delhi,Laptop,Electronics,1,55000.0,20,44000.0,Net Banking,3.0
+1312,2025-05-11,C0312,Amit,Female,47,Delhi,Delhi,Watch,Accessories,2,4500.0,10,8100.0,UPI,3.3
+1313,2025-02-11,C0313,Rahul,Male,40,Delhi,Delhi,Headphones,Electronics,4,2000.0,10,7200.0,Net Banking,4.8
+1314,2025-05-19,C0314,Karan,Male,55,Pune,Maharashtra,Watch,Accessories,5,4500.0,20,18000.0,Card,4.0
+1315,2025-03-28,C0315,Priya,Female,57,Pune,Maharashtra,Mobile,Electronics,2,25000.0,15,42500.0,Net Banking,2.6
+1316,2025-02-18,C0316,Priya,Male,28,Delhi,Delhi,Watch,Accessories,4,4500.0,20,14400.0,UPI,2.5
+1317,2025-03-05,C0317,Anjali,Male,24,Pune,Maharashtra,Rice,Grocery,3,1200.0,20,2880.0,Card,3.7
+1318,2025-03-25,C0318,Amit,Male,49,Indore,Madhya Pradesh,Laptop,Electronics,5,55000.0,20,220000.0,UPI,3.7
+1319,2025-03-01,C0319,Priya,Male,31,Indore,Madhya Pradesh,Mobile,Electronics,2,25000.0,0,50000.0,Card,4.5
+1320,2025-03-07,C0320,Pooja,Male,54,Indore,Madhya Pradesh,Headphones,Electronics,2,2000.0,15,3400.0,UPI,3.3
+1321,2025-02-03,C0321,Priya,Female,18,Bhopal,Madhya Pradesh,Watch,Accessories,2,4500.0,20,7200.0,Card,4.3
+1322,2025-03-16,C0322,Rohit,Male,38,Jaipur,Rajasthan,Shoes,Fashion,2,3000.0,15,5100.0,Net Banking,3.1
+1323,2025-02-24,C0323,Anjali,Female,37,Mumbai,Maharashtra,Shoes,Fashion,3,3000.0,10,8100.0,Cash,4.7
+1324,2025-03-15,C0324,Priya,Male,31,Jaipur,Rajasthan,Mobile,Electronics,4,25000.0,10,90000.0,Cash,3.2
+1325,2025-01-07,C0325,Rahul,Male,40,Indore,Madhya Pradesh,Mobile,Electronics,2,25000.0,0,50000.0,Net Banking,2.7
+1326,2025-05-26,C0326,Priya,Female,23,Pune,Maharashtra,Watch,Accessories,5,4500.0,10,20250.0,UPI,4.1
+1327,2025-01-29,C0327,Rahul,Male,41,Jaipur,Rajasthan,Watch,Accessories,3,4500.0,0,13500.0,Cash,2.6
+1328,2025-04-05,C0328,Neha,Male,60,Indore,Madhya Pradesh,Watch,Accessories,2,4500.0,20,7200.0,UPI,4.8
+1329,2025-03-10,C0329,Priya,Male,58,Jaipur,Rajasthan,Mobile,Electronics,3,25000.0,10,67500.0,Card,3.6
+1330,2025-03-10,C0330,Priya,Male,60,Indore,Madhya Pradesh,Shoes,Fashion,4,3000.0,5,11400.0,Net Banking,4.2
+1331,2025-01-03,C0331,Rohit,Female,35,Mumbai,Maharashtra,Laptop,Electronics,3,55000.0,10,148500.0,Net Banking,3.9
+1332,2025-05-25,C0332,Sneha,Male,37,Jaipur,Rajasthan,Headphones,Electronics,3,2000.0,20,4800.0,Card,2.8
+1333,2025-04-01,C0333,Vikas,Female,45,Bhopal,Madhya Pradesh,Laptop,Electronics,3,55000.0,15,140250.0,Cash,3.5
+1334,2025-03-29,C0334,Karan,Female,29,Jaipur,Rajasthan,Laptop,Electronics,1,55000.0,20,44000.0,Net Banking,3.3
+1335,2025-03-29,C0335,Amit,Female,24,Mumbai,Maharashtra,Headphones,Electronics,2,2000.0,10,3600.0,UPI,4.5
+1336,2025-01-21,C0336,Karan,Male,20,Pune,Maharashtra,Mobile,Electronics,5,25000.0,20,100000.0,Cash,4.1
+1337,2025-04-29,C0337,Karan,Male,51,Mumbai,Maharashtra,Headphones,Electronics,4,2000.0,10,7200.0,Net Banking,4.0
+1338,2025-03-10,C0338,Neha,Female,55,Pune,Maharashtra,Shoes,Fashion,2,3000.0,10,5400.0,Card,3.2
+1339,2025-01-22,C0339,Sneha,Female,49,Indore,Madhya Pradesh,Shoes,Fashion,5,3000.0,5,14250.0,Cash,4.6
+1340,2025-06-26,C0340,Priya,Female,28,Indore,Madhya Pradesh,Laptop,Electronics,5,55000.0,5,261250.0,Card,3.4
+1341,2025-05-14,C0341,Rohit,Male,21,Mumbai,Maharashtra,Mobile,Electronics,2,25000.0,0,50000.0,UPI,3.2
+1342,2025-01-05,C0342,Priya,Male,18,Jaipur,Rajasthan,Watch,Accessories,2,4500.0,20,7200.0,Cash,3.4
+1343,2025-03-27,C0343,Anjali,Male,23,Pune,Maharashtra,Shoes,Fashion,5,3000.0,0,15000.0,Cash,3.7
+1344,2025-02-16,C0344,Priya,Male,26,Jaipur,Rajasthan,Mobile,Electronics,1,25000.0,15,21250.0,Cash,3.1
+1345,2025-01-09,C0345,Karan,Female,59,Delhi,Delhi,Watch,Accessories,4,4500.0,15,15300.0,Cash,4.0
+1346,2025-05-03,C0346,Pooja,Female,28,Delhi,Delhi,Mobile,Electronics,4,25000.0,10,90000.0,Net Banking,4.1
+1347,2025-03-03,C0347,Vikas,Female,26,Pune,Maharashtra,Rice,Grocery,2,1200.0,10,2160.0,UPI,3.7
+1348,2025-05-23,C0348,Pooja,Female,56,Jaipur,Rajasthan,Mobile,Electronics,1,25000.0,10,22500.0,Cash,4.3
+1349,2025-01-17,C0349,Rohit,Male,50,Pune,Maharashtra,Watch,Accessories,1,4500.0,0,4500.0,Card,4.3
+1350,2025-03-07,C0350,Karan,Male,25,Delhi,Delhi,Watch,Accessories,4,4500.0,5,17100.0,Cash,4.8
+1351,2025-06-10,C0351,Amit,Female,42,Delhi,Delhi,Shoes,Fashion,5,3000.0,5,14250.0,Card,5.0
+1352,2025-04-26,C0352,Anjali,Male,51,Indore,Madhya Pradesh,Watch,Accessories,5,4500.0,0,22500.0,Card,2.7
+1353,2025-05-30,C0353,Amit,Female,56,Jaipur,Rajasthan,Headphones,Electronics,3,2000.0,15,5100.0,Cash,3.6
+1354,2025-03-13,C0354,Neha,Male,37,Jaipur,Rajasthan,Mobile,Electronics,4,25000.0,20,80000.0,Net Banking,4.4
+1355,2025-01-24,C0355,Karan,Female,30,Delhi,Delhi,Shoes,Fashion,2,3000.0,20,4800.0,Card,4.8
+1356,2025-01-01,C0356,Anjali,Male,20,Jaipur,Rajasthan,Headphones,Electronics,1,2000.0,10,1800.0,UPI,5.0
+1357,2025-03-20,C0357,Rahul,Female,58,Delhi,Delhi,Rice,Grocery,2,1200.0,0,2400.0,Card,3.5
+1358,2025-01-26,C0358,Vikas,Female,28,Delhi,Delhi,Rice,Grocery,4,1200.0,10,4320.0,UPI,2.6
+1359,2025-04-26,C0359,Vikas,Male,40,Indore,Madhya Pradesh,Mobile,Electronics,4,25000.0,15,85000.0,Card,4.4
+1360,2025-04-19,C0360,Pooja,Male,28,Bhopal,Madhya Pradesh,Shoes,Fashion,5,3000.0,20,12000.0,Net Banking,2.5
+1361,2025-04-07,C0361,Pooja,Female,44,Indore,Madhya Pradesh,Headphones,Electronics,2,2000.0,10,3600.0,Card,5.0
+1362,2025-04-18,C0362,Priya,Female,27,Bhopal,Madhya Pradesh,Shoes,Fashion,1,3000.0,15,2550.0,Cash,3.0
+1363,2025-01-04,C0363,Pooja,Male,42,Jaipur,Rajasthan,Shoes,Fashion,1,3000.0,10,2700.0,UPI,4.3
+1364,2025-05-07,C0364,Amit,Male,38,Jaipur,Rajasthan,Shoes,Fashion,5,3000.0,10,13500.0,Cash,4.1
+1365,2025-05-14,C0365,Anjali,Male,28,Bhopal,Madhya Pradesh,Mobile,Electronics,3,25000.0,15,63750.0,Net Banking,4.2
+1366,2025-05-02,C0366,Amit,Male,25,Bhopal,Madhya Pradesh,Shoes,Fashion,5,3000.0,5,14250.0,Net Banking,3.5
+1367,2025-05-20,C0367,Karan,Male,32,Indore,Madhya Pradesh,Laptop,Electronics,3,55000.0,15,140250.0,Cash,3.7
+1368,2025-04-24,C0368,Amit,Male,40,Pune,Maharashtra,Rice,Grocery,4,1200.0,15,4080.0,Cash,3.3
+1369,2025-04-27,C0369,Priya,Female,51,Delhi,Delhi,Rice,Grocery,2,1200.0,15,2040.0,Cash,2.6
+1370,2025-04-30,C0370,Pooja,Male,36,Bhopal,Madhya Pradesh,Watch,Accessories,1,4500.0,0,4500.0,UPI,4.8
+1371,2025-03-25,C0371,Rohit,Male,23,Indore,Madhya Pradesh,Watch,Accessories,5,4500.0,10,20250.0,Card,4.8
+1372,2025-01-18,C0372,Priya,Female,49,Indore,Madhya Pradesh,Laptop,Electronics,1,55000.0,15,46750.0,Net Banking,3.3
+1373,2025-02-24,C0373,Anjali,Female,28,Mumbai,Maharashtra,Laptop,Electronics,3,55000.0,15,140250.0,Net Banking,4.0
+1374,2025-04-17,C0374,Neha,Male,47,Mumbai,Maharashtra,Rice,Grocery,5,1200.0,15,5100.0,UPI,4.0
+1375,2025-02-26,C0375,Neha,Female,47,Indore,Madhya Pradesh,Watch,Accessories,3,4500.0,20,10800.0,Cash,2.7
+1376,2025-02-01,C0376,Sneha,Female,47,Delhi,Delhi,Watch,Accessories,5,4500.0,5,21375.0,Card,2.7
+1377,2025-02-11,C0377,Amit,Female,52,Jaipur,Rajasthan,Laptop,Electronics,2,55000.0,20,88000.0,UPI,3.4
+1378,2025-06-14,C0378,Rahul,Female,25,Pune,Maharashtra,Mobile,Electronics,2,25000.0,10,45000.0,Card,3.9
+1379,2025-01-31,C0379,Sneha,Male,36,Indore,Madhya Pradesh,Laptop,Electronics,1,55000.0,0,55000.0,Card,4.9
+1380,2025-01-30,C0380,Rohit,Female,40,Mumbai,Maharashtra,Watch,Accessories,4,4500.0,15,15300.0,Cash,4.2
+1381,2025-01-17,C0381,Rahul,Male,39,Delhi,Delhi,Rice,Grocery,5,1200.0,15,5100.0,Net Banking,4.1
+1382,2025-02-07,C0382,Karan,Male,54,Jaipur,Rajasthan,Headphones,Electronics,2,2000.0,5,3800.0,UPI,2.6
+1383,2025-03-17,C0383,Sneha,Male,37,Bhopal,Madhya Pradesh,Shoes,Fashion,1,3000.0,0,3000.0,Net Banking,4.4
+1384,2025-04-20,C0384,Rahul,Female,42,Bhopal,Madhya Pradesh,Headphones,Electronics,1,2000.0,20,1600.0,Cash,3.9
+1385,2025-02-22,C0385,Rahul,Female,20,Jaipur,Rajasthan,Laptop,Electronics,4,55000.0,5,209000.0,Card,3.4
+1386,2025-05-29,C0386,Karan,Male,60,Mumbai,Maharashtra,Watch,Accessories,3,4500.0,20,10800.0,Card,3.0
+1387,2025-02-15,C0387,Priya,Male,18,Mumbai,Maharashtra,Laptop,Electronics,2,55000.0,20,88000.0,Cash,4.5
+1388,2025-04-07,C0388,Pooja,Female,31,Indore,Madhya Pradesh,Mobile,Electronics,5,25000.0,20,100000.0,UPI,3.6
+1389,2025-06-27,C0389,Karan,Male,33,Delhi,Delhi,Headphones,Electronics,4,2000.0,5,7600.0,Card,4.4
+1390,2025-06-27,C0390,Sneha,Female,40,Indore,Madhya Pradesh,Headphones,Electronics,3,2000.0,0,6000.0,Cash,3.8
+1391,2025-05-08,C0391,Anjali,Female,48,Bhopal,Madhya Pradesh,Laptop,Electronics,5,55000.0,15,233750.0,Net Banking,3.7
+1392,2025-03-11,C0392,Amit,Male,28,Indore,Madhya Pradesh,Mobile,Electronics,2,25000.0,20,40000.0,Net Banking,3.9
+1393,2025-02-01,C0393,Sneha,Male,30,Mumbai,Maharashtra,Headphones,Electronics,4,2000.0,20,6400.0,UPI,3.6
+1394,2025-06-23,C0394,Rohit,Male,47,Mumbai,Maharashtra,Mobile,Electronics,4,25000.0,5,95000.0,Net Banking,4.2
+1395,2025-05-30,C0395,Rohit,Male,38,Bhopal,Madhya Pradesh,Laptop,Electronics,4,55000.0,0,220000.0,Net Banking,4.2
+1396,2025-03-01,C0396,Sneha,Male,46,Pune,Maharashtra,Rice,Grocery,3,1200.0,0,3600.0,Cash,3.6
+1397,2025-05-04,C0397,Amit,Female,57,Jaipur,Rajasthan,Watch,Accessories,2,4500.0,5,8550.0,Cash,4.1
+1398,2025-05-04,C0398,Rohit,Male,60,Mumbai,Maharashtra,Laptop,Electronics,4,55000.0,0,220000.0,Cash,2.5
+1399,2025-04-09,C0399,Pooja,Female,49,Bhopal,Madhya Pradesh,Rice,Grocery,3,1200.0,5,3420.0,UPI,3.0
+1400,2025-01-28,C0400,Priya,Female,28,Mumbai,Maharashtra,Shoes,Fashion,2,3000.0,0,6000.0,Card,3.8
+1401,2025-03-15,C0401,Priya,Female,45,Bhopal,Madhya Pradesh,Watch,Accessories,5,4500.0,20,18000.0,Cash,2.7
+1402,2025-04-10,C0402,Rohit,Female,52,Jaipur,Rajasthan,Rice,Grocery,1,1200.0,15,1020.0,Cash,2.7
+1403,2025-04-21,C0403,Rohit,Male,44,Pune,Maharashtra,Headphones,Electronics,3,2000.0,15,5100.0,UPI,2.7
+1404,2025-06-25,C0404,Rahul,Male,36,Jaipur,Rajasthan,Laptop,Electronics,3,55000.0,15,140250.0,Net Banking,4.7
+1405,2025-05-12,C0405,Neha,Male,29,Pune,Maharashtra,Mobile,Electronics,4,25000.0,0,100000.0,Card,4.6
+1406,2025-05-07,C0406,Neha,Female,45,Indore,Madhya Pradesh,Shoes,Fashion,1,3000.0,0,3000.0,Card,4.3
+1407,2025-05-10,C0407,Rahul,Male,37,Mumbai,Maharashtra,Mobile,Electronics,2,25000.0,15,42500.0,UPI,2.7
+1408,2025-03-25,C0408,Karan,Male,29,Mumbai,Maharashtra,Laptop,Electronics,1,55000.0,20,44000.0,Cash,4.7
+1409,2025-02-01,C0409,Karan,Female,35,Delhi,Delhi,Headphones,Electronics,4,2000.0,10,7200.0,Card,4.7
+1410,2025-06-22,C0410,Amit,Female,29,Indore,Madhya Pradesh,Shoes,Fashion,5,3000.0,15,12750.0,UPI,3.6
+1411,2025-04-12,C0411,Amit,Male,18,Delhi,Delhi,Headphones,Electronics,2,2000.0,5,3800.0,UPI,3.7
+1412,2025-02-13,C0412,Rohit,Female,54,Indore,Madhya Pradesh,Laptop,Electronics,2,55000.0,10,99000.0,Card,3.0
+1413,2025-05-04,C0413,Priya,Female,54,Mumbai,Maharashtra,Headphones,Electronics,5,2000.0,10,9000.0,Cash,5.0
+1414,2025-06-04,C0414,Sneha,Male,44,Indore,Madhya Pradesh,Mobile,Electronics,3,25000.0,10,67500.0,Card,5.0
+1415,2025-03-05,C0415,Priya,Female,21,Delhi,Delhi,Headphones,Electronics,1,2000.0,15,1700.0,Cash,3.2
+1416,2025-04-01,C0416,Vikas,Female,18,Indore,Madhya Pradesh,Headphones,Electronics,3,2000.0,5,5700.0,Card,4.6
+1417,2025-02-20,C0417,Priya,Male,32,Indore,Madhya Pradesh,Laptop,Electronics,4,55000.0,5,209000.0,UPI,3.8
+1418,2025-04-15,C0418,Rahul,Male,23,Delhi,Delhi,Watch,Accessories,5,4500.0,10,20250.0,Net Banking,2.6
+1419,2025-01-17,C0419,Karan,Male,40,Bhopal,Madhya Pradesh,Rice,Grocery,2,1200.0,0,2400.0,UPI,3.2
+1420,2025-03-02,C0420,Priya,Male,24,Indore,Madhya Pradesh,Headphones,Electronics,5,2000.0,15,8500.0,UPI,4.5
+1421,2025-06-29,C0421,Rohit,Female,24,Mumbai,Maharashtra,Shoes,Fashion,3,3000.0,15,7650.0,Card,4.4
+1422,2025-05-18,C0422,Priya,Male,58,Bhopal,Madhya Pradesh,Headphones,Electronics,5,2000.0,20,8000.0,Card,3.4
+1423,2025-06-16,C0423,Rahul,Male,38,Delhi,Delhi,Headphones,Electronics,5,2000.0,0,10000.0,UPI,4.2
+1424,2025-05-15,C0424,Anjali,Female,44,Mumbai,Maharashtra,Laptop,Electronics,3,55000.0,5,156750.0,Net Banking,4.2
+1425,2025-05-09,C0425,Rohit,Male,51,Mumbai,Maharashtra,Shoes,Fashion,5,3000.0,10,13500.0,UPI,3.8
+1426,2025-06-16,C0426,Vikas,Male,21,Jaipur,Rajasthan,Rice,Grocery,5,1200.0,5,5700.0,Net Banking,4.0
+1427,2025-01-13,C0427,Sneha,Male,33,Pune,Maharashtra,Watch,Accessories,3,4500.0,10,12150.0,UPI,4.3
+1428,2025-04-14,C0428,Rohit,Male,22,Indore,Madhya Pradesh,Laptop,Electronics,4,55000.0,15,187000.0,Net Banking,4.1
+1429,2025-06-09,C0429,Karan,Female,50,Pune,Maharashtra,Shoes,Fashion,2,3000.0,20,4800.0,Card,2.8
+1430,2025-03-19,C0430,Rahul,Male,49,Indore,Madhya Pradesh,Shoes,Fashion,3,3000.0,10,8100.0,UPI,3.1
+1431,2025-05-21,C0431,Anjali,Male,58,Delhi,Delhi,Shoes,Fashion,3,3000.0,15,7650.0,UPI,3.7
+1432,2025-03-13,C0432,Amit,Male,19,Bhopal,Madhya Pradesh,Shoes,Fashion,2,3000.0,15,5100.0,UPI,3.8
+1433,2025-06-03,C0433,Amit,Male,21,Bhopal,Madhya Pradesh,Headphones,Electronics,1,2000.0,15,1700.0,Cash,4.7
+1434,2025-06-18,C0434,Rohit,Male,35,Jaipur,Rajasthan,Mobile,Electronics,1,25000.0,5,23750.0,Card,5.0
+1435,2025-03-21,C0435,Priya,Male,25,Indore,Madhya Pradesh,Headphones,Electronics,4,2000.0,5,7600.0,UPI,2.9
+1436,2025-03-26,C0436,Sneha,Male,22,Indore,Madhya Pradesh,Shoes,Fashion,5,3000.0,0,15000.0,Cash,4.2
+1437,2025-03-27,C0437,Rohit,Female,28,Delhi,Delhi,Rice,Grocery,4,1200.0,20,3840.0,Card,4.5
+1438,2025-05-29,C0438,Amit,Female,30,Pune,Maharashtra,Shoes,Fashion,3,3000.0,15,7650.0,Net Banking,2.8
+1439,2025-06-03,C0439,Rohit,Female,43,Delhi,Delhi,Laptop,Electronics,4,55000.0,20,176000.0,UPI,4.2
+1440,2025-03-31,C0440,Amit,Male,38,Delhi,Delhi,Rice,Grocery,2,1200.0,10,2160.0,UPI,3.5
+1441,2025-02-14,C0441,Rahul,Male,29,Delhi,Delhi,Mobile,Electronics,3,25000.0,20,60000.0,Net Banking,4.6
+1442,2025-04-24,C0442,Amit,Male,54,Pune,Maharashtra,Watch,Accessories,4,4500.0,20,14400.0,UPI,2.5
+1443,2025-03-02,C0443,Amit,Male,41,Jaipur,Rajasthan,Shoes,Fashion,2,3000.0,5,5700.0,Net Banking,3.5
+1444,2025-04-08,C0444,Neha,Male,37,Jaipur,Rajasthan,Headphones,Electronics,3,2000.0,10,5400.0,UPI,4.9
+1445,2025-03-29,C0445,Priya,Male,54,Delhi,Delhi,Mobile,Electronics,5,25000.0,20,100000.0,UPI,2.7
+1446,2025-03-22,C0446,Rohit,Female,32,Delhi,Delhi,Rice,Grocery,4,1200.0,0,4800.0,Net Banking,4.5
+1447,2025-02-08,C0447,Anjali,Female,19,Indore,Madhya Pradesh,Shoes,Fashion,2,3000.0,20,4800.0,UPI,3.4
+1448,2025-04-25,C0448,Pooja,Female,38,Bhopal,Madhya Pradesh,Rice,Grocery,1,1200.0,20,960.0,Cash,4.0
+1449,2025-05-23,C0449,Karan,Male,24,Bhopal,Madhya Pradesh,Laptop,Electronics,3,55000.0,5,156750.0,Cash,3.1
+1450,2025-02-04,C0450,Amit,Male,24,Mumbai,Maharashtra,Laptop,Electronics,5,55000.0,0,275000.0,UPI,3.9
+1451,2025-01-29,C0451,Anjali,Male,23,Indore,Madhya Pradesh,Laptop,Electronics,2,55000.0,10,99000.0,Cash,4.5
+1452,2025-05-24,C0452,Pooja,Male,57,Jaipur,Rajasthan,Mobile,Electronics,1,25000.0,5,23750.0,Net Banking,4.0
+1453,2025-03-21,C0453,Pooja,Male,34,Bhopal,Madhya Pradesh,Headphones,Electronics,5,2000.0,0,10000.0,Net Banking,4.2
+1454,2025-01-02,C0454,Neha,Female,52,Jaipur,Rajasthan,Watch,Accessories,5,4500.0,0,22500.0,Net Banking,3.3
+1455,2025-03-10,C0455,Pooja,Male,48,Pune,Maharashtra,Shoes,Fashion,5,3000.0,15,12750.0,UPI,3.8
+1456,2025-03-15,C0456,Rohit,Female,57,Indore,Madhya Pradesh,Shoes,Fashion,2,3000.0,20,4800.0,Cash,3.8
+1457,2025-06-06,C0457,Anjali,Female,26,Delhi,Delhi,Headphones,Electronics,2,2000.0,15,3400.0,UPI,4.6
+1458,2025-05-14,C0458,Karan,Female,38,Indore,Madhya Pradesh,Shoes,Fashion,1,3000.0,10,2700.0,Card,3.1
+1459,2025-06-02,C0459,Sneha,Male,31,Indore,Madhya Pradesh,Rice,Grocery,2,1200.0,10,2160.0,Cash,4.7
+1460,2025-01-17,C0460,Vikas,Female,52,Pune,Maharashtra,Mobile,Electronics,4,25000.0,10,90000.0,UPI,3.8
+1461,2025-05-29,C0461,Rohit,Female,55,Mumbai,Maharashtra,Headphones,Electronics,1,2000.0,10,1800.0,Card,3.6
+1462,2025-05-10,C0462,Amit,Male,26,Bhopal,Madhya Pradesh,Shoes,Fashion,2,3000.0,15,5100.0,Cash,3.0
+1463,2025-04-23,C0463,Priya,Female,41,Delhi,Delhi,Laptop,Electronics,3,55000.0,15,140250.0,UPI,3.0
+1464,2025-04-04,C0464,Rohit,Female,52,Jaipur,Rajasthan,Headphones,Electronics,5,2000.0,0,10000.0,Net Banking,3.4
+1465,2025-01-11,C0465,Vikas,Female,44,Mumbai,Maharashtra,Headphones,Electronics,2,2000.0,5,3800.0,UPI,3.4
+1466,2025-01-28,C0466,Vikas,Male,30,Pune,Maharashtra,Headphones,Electronics,4,2000.0,20,6400.0,Cash,3.7
+1467,2025-01-31,C0467,Rohit,Female,42,Bhopal,Madhya Pradesh,Mobile,Electronics,2,25000.0,10,45000.0,Cash,2.6
+1468,2025-02-06,C0468,Karan,Female,47,Bhopal,Madhya Pradesh,Headphones,Electronics,4,2000.0,15,6800.0,Net Banking,4.0
+1469,2025-03-23,C0469,Neha,Female,19,Delhi,Delhi,Laptop,Electronics,5,55000.0,5,261250.0,Cash,4.7
+1470,2025-01-14,C0470,Pooja,Male,40,Pune,Maharashtra,Shoes,Fashion,2,3000.0,15,5100.0,Net Banking,3.5
+1471,2025-02-22,C0471,Priya,Male,59,Pune,Maharashtra,Mobile,Electronics,5,25000.0,0,125000.0,UPI,2.6
+1472,2025-06-10,C0472,Anjali,Male,56,Indore,Madhya Pradesh,Shoes,Fashion,2,3000.0,5,5700.0,Net Banking,4.3
+1473,2025-05-25,C0473,Rohit,Female,43,Bhopal,Madhya Pradesh,Mobile,Electronics,1,25000.0,15,21250.0,Net Banking,2.8
+1474,2025-05-07,C0474,Vikas,Male,48,Indore,Madhya Pradesh,Watch,Accessories,1,4500.0,5,4275.0,Card,4.6
+1475,2025-05-31,C0475,Rahul,Male,49,Bhopal,Madhya Pradesh,Shoes,Fashion,1,3000.0,20,2400.0,Cash,3.6
+1476,2025-01-05,C0476,Vikas,Male,44,Delhi,Delhi,Watch,Accessories,5,4500.0,5,21375.0,Net Banking,4.4
+1477,2025-03-17,C0477,Amit,Male,54,Delhi,Delhi,Rice,Grocery,4,1200.0,0,4800.0,Net Banking,3.6
+1478,2025-02-09,C0478,Karan,Male,53,Pune,Maharashtra,Mobile,Electronics,4,25000.0,20,80000.0,Net Banking,4.3
+1479,2025-05-25,C0479,Rohit,Female,52,Mumbai,Maharashtra,Shoes,Fashion,2,3000.0,5,5700.0,Card,3.3
+1480,2025-01-20,C0480,Rohit,Female,21,Bhopal,Madhya Pradesh,Watch,Accessories,2,4500.0,10,8100.0,Cash,4.2
+1481,2025-06-02,C0481,Amit,Male,22,Jaipur,Rajasthan,Watch,Accessories,4,4500.0,0,18000.0,Cash,4.7
+1482,2025-03-22,C0482,Rohit,Male,26,Bhopal,Madhya Pradesh,Rice,Grocery,4,1200.0,0,4800.0,Net Banking,4.7
+1483,2025-06-20,C0483,Rahul,Male,56,Pune,Maharashtra,Watch,Accessories,5,4500.0,10,20250.0,Cash,3.5
+1484,2025-04-14,C0484,Rahul,Female,21,Mumbai,Maharashtra,Laptop,Electronics,2,55000.0,0,110000.0,UPI,3.5
+1485,2025-03-29,C0485,Anjali,Female,38,Bhopal,Madhya Pradesh,Laptop,Electronics,3,55000.0,5,156750.0,Card,2.6
+1486,2025-01-08,C0486,Neha,Male,41,Delhi,Delhi,Laptop,Electronics,4,55000.0,0,220000.0,Net Banking,2.5
+1487,2025-03-04,C0487,Pooja,Male,27,Jaipur,Rajasthan,Watch,Accessories,5,4500.0,5,21375.0,Net Banking,5.0
+1488,2025-01-30,C0488,Pooja,Female,28,Indore,Madhya Pradesh,Laptop,Electronics,3,55000.0,0,165000.0,Cash,3.9
+1489,2025-05-08,C0489,Pooja,Male,23,Bhopal,Madhya Pradesh,Rice,Grocery,3,1200.0,10,3240.0,Cash,3.8
+1490,2025-06-09,C0490,Sneha,Male,40,Indore,Madhya Pradesh,Headphones,Electronics,2,2000.0,10,3600.0,Card,3.1
+1491,2025-04-25,C0491,Priya,Male,28,Mumbai,Maharashtra,Watch,Accessories,5,4500.0,0,22500.0,Cash,3.1
+1492,2025-02-06,C0492,Pooja,Male,45,Jaipur,Rajasthan,Headphones,Electronics,2,2000.0,5,3800.0,Net Banking,2.7
+1493,2025-06-10,C0493,Pooja,Female,55,Pune,Maharashtra,Laptop,Electronics,4,55000.0,20,176000.0,Net Banking,3.4
+1494,2025-01-29,C0494,Vikas,Male,18,Mumbai,Maharashtra,Rice,Grocery,4,1200.0,0,4800.0,Card,3.2
+1495,2025-01-23,C0495,Anjali,Female,34,Indore,Madhya Pradesh,Watch,Accessories,1,4500.0,15,3825.0,Card,4.1
+1496,2025-01-31,C0496,Pooja,Male,41,Indore,Madhya Pradesh,Shoes,Fashion,4,3000.0,5,11400.0,Card,3.2
+1497,2025-02-23,C0497,Vikas,Male,32,Bhopal,Madhya Pradesh,Mobile,Electronics,2,25000.0,15,42500.0,Cash,4.9
+1498,2025-04-14,C0498,Amit,Female,30,Pune,Maharashtra,Mobile,Electronics,4,25000.0,20,80000.0,Card,3.0
+1499,2025-05-24,C0499,Priya,Female,35,Jaipur,Rajasthan,Rice,Grocery,4,1200.0,20,3840.0,Net Banking,4.6
+1500,2025-04-29,C0500,Vikas,Male,33,Pune,Maharashtra,Headphones,Electronics,1,2000.0,0,2000.0,UPI,3.0
+1501,2025-06-13,C0501,Pooja,Female,29,Jaipur,Rajasthan,Shoes,Fashion,4,3000.0,20,9600.0,UPI,4.3
+1502,2025-05-07,C0502,Sneha,Female,39,Mumbai,Maharashtra,Headphones,Electronics,1,2000.0,15,1700.0,Net Banking,4.5
+1503,2025-02-10,C0503,Rohit,Female,18,Pune,Maharashtra,Watch,Accessories,4,4500.0,5,17100.0,Cash,3.9
+1504,2025-06-27,C0504,Rohit,Male,44,Mumbai,Maharashtra,Laptop,Electronics,3,55000.0,20,132000.0,Net Banking,3.9
+1505,2025-06-18,C0505,Vikas,Female,21,Bhopal,Madhya Pradesh,Headphones,Electronics,2,2000.0,5,3800.0,UPI,4.9
+1506,2025-04-03,C0506,Neha,Male,58,Jaipur,Rajasthan,Mobile,Electronics,5,25000.0,10,112500.0,Cash,3.9
+1507,2025-05-12,C0507,Sneha,Female,48,Mumbai,Maharashtra,Headphones,Electronics,4,2000.0,20,6400.0,Net Banking,4.7
+1508,2025-02-13,C0508,Rahul,Female,57,Pune,Maharashtra,Rice,Grocery,4,1200.0,10,4320.0,Card,2.8
+1509,2025-02-14,C0509,Karan,Male,45,Jaipur,Rajasthan,Mobile,Electronics,1,25000.0,5,23750.0,UPI,3.5
+1510,2025-03-27,C0510,Amit,Female,18,Mumbai,Maharashtra,Mobile,Electronics,2,25000.0,20,40000.0,Cash,4.8
+1511,2025-06-06,C0511,Neha,Female,56,Pune,Maharashtra,Mobile,Electronics,2,25000.0,15,42500.0,Card,4.1
+1512,2025-04-27,C0512,Neha,Female,51,Mumbai,Maharashtra,Watch,Accessories,5,4500.0,10,20250.0,UPI,2.6
+1513,2025-04-16,C0513,Amit,Female,40,Bhopal,Madhya Pradesh,Laptop,Electronics,3,55000.0,20,132000.0,Card,3.5
+1514,2025-01-05,C0514,Priya,Male,41,Jaipur,Rajasthan,Watch,Accessories,3,4500.0,0,13500.0,Net Banking,2.7
+1515,2025-02-07,C0515,Priya,Male,43,Indore,Madhya Pradesh,Watch,Accessories,5,4500.0,10,20250.0,UPI,4.3
+1516,2025-06-24,C0516,Rahul,Female,38,Jaipur,Rajasthan,Watch,Accessories,1,4500.0,5,4275.0,Net Banking,3.2
+1517,2025-03-12,C0517,Priya,Male,18,Pune,Maharashtra,Mobile,Electronics,5,25000.0,10,112500.0,Net Banking,2.5
+1518,2025-06-23,C0518,Priya,Female,48,Bhopal,Madhya Pradesh,Rice,Grocery,3,1200.0,20,2880.0,Net Banking,4.5
+1519,2025-01-15,C0519,Priya,Female,32,Delhi,Delhi,Laptop,Electronics,5,55000.0,0,275000.0,Net Banking,3.4
+1520,2025-06-24,C0520,Anjali,Female,37,Jaipur,Rajasthan,Watch,Accessories,3,4500.0,10,12150.0,UPI,3.9
+1521,2025-06-27,C0521,Pooja,Female,25,Jaipur,Rajasthan,Laptop,Electronics,5,55000.0,5,261250.0,Card,3.8
+1522,2025-01-31,C0522,Anjali,Male,45,Jaipur,Rajasthan,Laptop,Electronics,5,55000.0,5,261250.0,Cash,3.5
+1523,2025-04-20,C0523,Priya,Female,26,Bhopal,Madhya Pradesh,Laptop,Electronics,4,55000.0,0,220000.0,Card,3.7
+1524,2025-04-15,C0524,Rahul,Male,59,Bhopal,Madhya Pradesh,Shoes,Fashion,2,3000.0,20,4800.0,Cash,3.7
+1525,2025-02-13,C0525,Amit,Female,41,Delhi,Delhi,Laptop,Electronics,1,55000.0,15,46750.0,Card,3.5
+1526,2025-06-17,C0526,Anjali,Female,22,Indore,Madhya Pradesh,Shoes,Fashion,4,3000.0,5,11400.0,UPI,2.9
+1527,2025-04-23,C0527,Rahul,Male,45,Delhi,Delhi,Watch,Accessories,2,4500.0,20,7200.0,Cash,3.7
+1528,2025-05-20,C0528,Rohit,Female,39,Delhi,Delhi,Rice,Grocery,5,1200.0,20,4800.0,Card,4.4
+1529,2025-05-07,C0529,Anjali,Female,51,Jaipur,Rajasthan,Laptop,Electronics,4,55000.0,10,198000.0,Card,3.9
+1530,2025-03-16,C0530,Priya,Male,57,Indore,Madhya Pradesh,Mobile,Electronics,4,25000.0,20,80000.0,Card,2.7
+1531,2025-06-16,C0531,Rohit,Female,53,Mumbai,Maharashtra,Laptop,Electronics,5,55000.0,10,247500.0,UPI,4.4
+1532,2025-03-23,C0532,Sneha,Male,19,Indore,Madhya Pradesh,Laptop,Electronics,1,55000.0,10,49500.0,UPI,3.8
+1533,2025-04-13,C0533,Pooja,Male,58,Delhi,Delhi,Headphones,Electronics,1,2000.0,10,1800.0,Cash,4.7
+1534,2025-06-24,C0534,Pooja,Female,47,Jaipur,Rajasthan,Watch,Accessories,1,4500.0,20,3600.0,Net Banking,2.8
+1535,2025-05-27,C0535,Rahul,Female,55,Bhopal,Madhya Pradesh,Watch,Accessories,2,4500.0,10,8100.0,Net Banking,4.2
+1536,2025-06-19,C0536,Vikas,Male,45,Jaipur,Rajasthan,Shoes,Fashion,3,3000.0,10,8100.0,UPI,2.8
+1537,2025-01-02,C0537,Pooja,Female,20,Indore,Madhya Pradesh,Rice,Grocery,4,1200.0,5,4560.0,Card,4.0
+1538,2025-03-08,C0538,Vikas,Male,22,Delhi,Delhi,Watch,Accessories,5,4500.0,15,19125.0,Cash,3.0
+1539,2025-05-13,C0539,Sneha,Female,44,Jaipur,Rajasthan,Headphones,Electronics,2,2000.0,20,3200.0,Net Banking,2.8
+1540,2025-05-13,C0540,Karan,Male,48,Jaipur,Rajasthan,Mobile,Electronics,3,25000.0,10,67500.0,Card,3.7
+1541,2025-02-26,C0541,Sneha,Female,21,Indore,Madhya Pradesh,Laptop,Electronics,4,55000.0,0,220000.0,Card,3.7
+1542,2025-04-19,C0542,Anjali,Female,40,Mumbai,Maharashtra,Shoes,Fashion,3,3000.0,20,7200.0,Net Banking,3.5
+1543,2025-01-27,C0543,Rohit,Female,45,Indore,Madhya Pradesh,Shoes,Fashion,5,3000.0,0,15000.0,UPI,4.0
+1544,2025-02-28,C0544,Pooja,Male,55,Jaipur,Rajasthan,Laptop,Electronics,3,55000.0,5,156750.0,UPI,5.0
+1545,2025-01-18,C0545,Rahul,Female,59,Delhi,Delhi,Headphones,Electronics,3,2000.0,5,5700.0,Card,3.0
+1546,2025-01-30,C0546,Pooja,Male,33,Pune,Maharashtra,Shoes,Fashion,3,3000.0,10,8100.0,UPI,3.6
+1547,2025-06-16,C0547,Anjali,Female,53,Jaipur,Rajasthan,Headphones,Electronics,5,2000.0,5,9500.0,Cash,4.5
+1548,2025-05-18,C0548,Anjali,Male,22,Pune,Maharashtra,Watch,Accessories,5,4500.0,20,18000.0,UPI,3.7
+1549,2025-03-13,C0549,Vikas,Female,57,Pune,Maharashtra,Watch,Accessories,5,4500.0,10,20250.0,Card,5.0
+1550,2025-05-03,C0550,Anjali,Female,37,Delhi,Delhi,Headphones,Electronics,1,2000.0,5,1900.0,Cash,4.5
+1551,2025-01-27,C0551,Amit,Female,31,Mumbai,Maharashtra,Watch,Accessories,1,4500.0,0,4500.0,Card,3.7
+1552,2025-03-07,C0552,Sneha,Male,35,Indore,Madhya Pradesh,Rice,Grocery,2,1200.0,20,1920.0,Cash,4.9
+1553,2025-04-05,C0553,Priya,Female,46,Pune,Maharashtra,Headphones,Electronics,3,2000.0,0,6000.0,UPI,4.8
+1554,2025-04-09,C0554,Priya,Male,40,Bhopal,Madhya Pradesh,Laptop,Electronics,2,55000.0,0,110000.0,Card,4.9
+1555,2025-06-21,C0555,Vikas,Male,18,Jaipur,Rajasthan,Laptop,Electronics,2,55000.0,15,93500.0,Net Banking,3.1
+1556,2025-02-28,C0556,Sneha,Female,27,Indore,Madhya Pradesh,Headphones,Electronics,4,2000.0,0,8000.0,Net Banking,2.6
+1557,2025-02-09,C0557,Rohit,Male,34,Pune,Maharashtra,Rice,Grocery,3,1200.0,20,2880.0,Cash,3.8
+1558,2025-05-04,C0558,Anjali,Male,29,Indore,Madhya Pradesh,Rice,Grocery,1,1200.0,20,960.0,Net Banking,3.2
+1559,2025-04-30,C0559,Sneha,Female,19,Indore,Madhya Pradesh,Laptop,Electronics,1,55000.0,10,49500.0,Net Banking,4.8
+1560,2025-04-10,C0560,Karan,Male,35,Indore,Madhya Pradesh,Rice,Grocery,4,1200.0,5,4560.0,Card,2.9
+1561,2025-02-16,C0561,Rohit,Male,44,Indore,Madhya Pradesh,Shoes,Fashion,5,3000.0,20,12000.0,Net Banking,2.7
+1562,2025-02-17,C0562,Amit,Male,21,Bhopal,Madhya Pradesh,Rice,Grocery,4,1200.0,0,4800.0,UPI,3.6
+1563,2025-06-06,C0563,Priya,Male,45,Mumbai,Maharashtra,Laptop,Electronics,2,55000.0,20,88000.0,Net Banking,4.6
+1564,2025-05-07,C0564,Amit,Male,21,Bhopal,Madhya Pradesh,Shoes,Fashion,5,3000.0,10,13500.0,Card,3.5
+1565,2025-04-16,C0565,Vikas,Female,25,Pune,Maharashtra,Rice,Grocery,5,1200.0,10,5400.0,UPI,4.7
+1566,2025-03-19,C0566,Rohit,Female,18,Jaipur,Rajasthan,Laptop,Electronics,3,55000.0,5,156750.0,Net Banking,3.6
+1567,2025-01-29,C0567,Rohit,Female,52,Pune,Maharashtra,Headphones,Electronics,4,2000.0,20,6400.0,Net Banking,4.0
+1568,2025-05-24,C0568,Rohit,Female,19,Jaipur,Rajasthan,Watch,Accessories,4,4500.0,10,16200.0,Card,4.6
+1569,2025-04-13,C0569,Amit,Male,35,Jaipur,Rajasthan,Laptop,Electronics,5,55000.0,5,261250.0,UPI,3.6
+1570,2025-02-23,C0570,Neha,Female,31,Mumbai,Maharashtra,Shoes,Fashion,5,3000.0,20,12000.0,Net Banking,3.3
+1571,2025-01-09,C0571,Pooja,Male,18,Pune,Maharashtra,Headphones,Electronics,1,2000.0,15,1700.0,UPI,4.7
+1572,2025-06-19,C0572,Vikas,Male,36,Indore,Madhya Pradesh,Watch,Accessories,3,4500.0,10,12150.0,Card,3.8
+1573,2025-03-01,C0573,Karan,Female,34,Bhopal,Madhya Pradesh,Shoes,Fashion,1,3000.0,20,2400.0,Net Banking,4.2
+1574,2025-05-22,C0574,Neha,Female,57,Jaipur,Rajasthan,Headphones,Electronics,2,2000.0,5,3800.0,UPI,2.8
+1575,2025-03-25,C0575,Sneha,Female,31,Jaipur,Rajasthan,Mobile,Electronics,4,25000.0,10,90000.0,Cash,2.7
+1576,2025-04-24,C0576,Karan,Male,25,Pune,Maharashtra,Rice,Grocery,3,1200.0,5,3420.0,UPI,3.3
+1577,2025-04-02,C0577,Karan,Female,18,Pune,Maharashtra,Watch,Accessories,4,4500.0,10,16200.0,UPI,4.6
+1578,2025-02-17,C0578,Rohit,Male,57,Indore,Madhya Pradesh,Mobile,Electronics,2,25000.0,15,42500.0,Card,3.3
+1579,2025-02-05,C0579,Pooja,Female,40,Indore,Madhya Pradesh,Headphones,Electronics,4,2000.0,20,6400.0,UPI,4.3
+1580,2025-04-07,C0580,Karan,Male,24,Indore,Madhya Pradesh,Mobile,Electronics,5,25000.0,0,125000.0,UPI,3.6
+1581,2025-01-09,C0581,Priya,Male,23,Indore,Madhya Pradesh,Laptop,Electronics,4,55000.0,5,209000.0,UPI,2.8
+1582,2025-06-28,C0582,Anjali,Female,21,Bhopal,Madhya Pradesh,Headphones,Electronics,4,2000.0,15,6800.0,Cash,2.9
+1583,2025-01-19,C0583,Priya,Female,39,Pune,Maharashtra,Headphones,Electronics,2,2000.0,20,3200.0,Cash,3.0
+1584,2025-06-10,C0584,Karan,Male,58,Bhopal,Madhya Pradesh,Watch,Accessories,2,4500.0,10,8100.0,Card,3.3
+1585,2025-01-12,C0585,Karan,Female,37,Delhi,Delhi,Laptop,Electronics,3,55000.0,20,132000.0,UPI,4.3
+1586,2025-04-08,C0586,Vikas,Male,30,Mumbai,Maharashtra,Mobile,Electronics,5,25000.0,0,125000.0,Card,4.0
+1587,2025-01-08,C0587,Sneha,Male,32,Bhopal,Madhya Pradesh,Headphones,Electronics,5,2000.0,10,9000.0,Net Banking,3.9
+1588,2025-01-08,C0588,Amit,Female,23,Mumbai,Maharashtra,Watch,Accessories,4,4500.0,15,15300.0,UPI,3.4
+1589,2025-06-11,C0589,Rahul,Female,24,Mumbai,Maharashtra,Mobile,Electronics,3,25000.0,5,71250.0,Net Banking,4.2
+1590,2025-01-29,C0590,Anjali,Male,49,Jaipur,Rajasthan,Laptop,Electronics,3,55000.0,10,148500.0,Net Banking,4.0
+1591,2025-03-25,C0591,Sneha,Female,48,Delhi,Delhi,Watch,Accessories,1,4500.0,10,4050.0,Net Banking,2.9
+1592,2025-01-27,C0592,Neha,Male,22,Delhi,Delhi,Shoes,Fashion,1,3000.0,0,3000.0,UPI,2.6
+1593,2025-05-14,C0593,Amit,Male,49,Mumbai,Maharashtra,Mobile,Electronics,2,25000.0,15,42500.0,UPI,3.0
+1594,2025-01-18,C0594,Rohit,Male,34,Mumbai,Maharashtra,Headphones,Electronics,4,2000.0,20,6400.0,UPI,2.9
+1595,2025-02-25,C0595,Neha,Male,41,Bhopal,Madhya Pradesh,Rice,Grocery,5,1200.0,20,4800.0,Card,3.6
+1596,2025-04-09,C0596,Neha,Female,51,Jaipur,Rajasthan,Rice,Grocery,2,1200.0,20,1920.0,Net Banking,2.6
+1597,2025-03-28,C0597,Karan,Male,43,Indore,Madhya Pradesh,Watch,Accessories,2,4500.0,20,7200.0,UPI,2.6
+1598,2025-02-08,C0598,Amit,Female,49,Bhopal,Madhya Pradesh,Shoes,Fashion,5,3000.0,20,12000.0,Card,3.9
+1599,2025-04-14,C0599,Sneha,Female,46,Pune,Maharashtra,Mobile,Electronics,1,25000.0,5,23750.0,Cash,3.3
+1600,2025-03-11,C0600,Neha,Female,27,Indore,Madhya Pradesh,Mobile,Electronics,5,25000.0,10,112500.0,Card,4.4
+1601,2025-03-19,C0601,Priya,Female,44,Indore,Madhya Pradesh,Watch,Accessories,5,4500.0,0,22500.0,UPI,4.0
+1602,2025-04-07,C0602,Rohit,Female,47,Indore,Madhya Pradesh,Headphones,Electronics,5,2000.0,10,9000.0,Net Banking,4.1
+1603,2025-04-24,C0603,Vikas,Male,28,Pune,Maharashtra,Headphones,Electronics,4,2000.0,20,6400.0,UPI,2.6
+1604,2025-06-29,C0604,Rohit,Male,53,Jaipur,Rajasthan,Mobile,Electronics,5,25000.0,10,112500.0,Net Banking,3.1
+1605,2025-01-06,C0605,Sneha,Male,58,Indore,Madhya Pradesh,Laptop,Electronics,1,55000.0,15,46750.0,Cash,4.5
+1606,2025-03-14,C0606,Karan,Female,19,Pune,Maharashtra,Shoes,Fashion,3,3000.0,0,9000.0,Cash,3.5
+1607,2025-05-20,C0607,Rohit,Female,58,Mumbai,Maharashtra,Headphones,Electronics,3,2000.0,15,5100.0,UPI,3.5
+1608,2025-03-18,C0608,Anjali,Female,46,Pune,Maharashtra,Watch,Accessories,2,4500.0,15,7650.0,Card,3.7
+1609,2025-05-26,C0609,Rahul,Female,51,Mumbai,Maharashtra,Rice,Grocery,4,1200.0,10,4320.0,Net Banking,3.0
+1610,2025-04-27,C0610,Amit,Female,53,Indore,Madhya Pradesh,Rice,Grocery,4,1200.0,10,4320.0,Net Banking,3.5
+1611,2025-05-21,C0611,Rahul,Female,48,Delhi,Delhi,Rice,Grocery,1,1200.0,0,1200.0,Card,4.2
+1612,2025-05-20,C0612,Karan,Male,25,Pune,Maharashtra,Laptop,Electronics,4,55000.0,0,220000.0,Card,4.9
+1613,2025-04-17,C0613,Vikas,Male,23,Pune,Maharashtra,Laptop,Electronics,3,55000.0,0,165000.0,UPI,3.7
+1614,2025-03-12,C0614,Karan,Male,42,Delhi,Delhi,Shoes,Fashion,3,3000.0,10,8100.0,UPI,4.4
+1615,2025-03-07,C0615,Sneha,Female,23,Mumbai,Maharashtra,Watch,Accessories,3,4500.0,10,12150.0,Cash,4.2
+1616,2025-05-05,C0616,Pooja,Male,36,Jaipur,Rajasthan,Shoes,Fashion,4,3000.0,5,11400.0,Cash,3.8
+1617,2025-01-23,C0617,Pooja,Male,49,Pune,Maharashtra,Laptop,Electronics,3,55000.0,0,165000.0,Net Banking,3.6
+1618,2025-01-02,C0618,Karan,Female,55,Delhi,Delhi,Shoes,Fashion,4,3000.0,15,10200.0,Net Banking,4.7
+1619,2025-01-07,C0619,Amit,Male,42,Jaipur,Rajasthan,Watch,Accessories,2,4500.0,20,7200.0,UPI,4.9
+1620,2025-03-19,C0620,Anjali,Male,39,Pune,Maharashtra,Rice,Grocery,3,1200.0,20,2880.0,Net Banking,3.1
+1621,2025-02-14,C0621,Neha,Male,48,Jaipur,Rajasthan,Shoes,Fashion,2,3000.0,10,5400.0,Card,4.6
+1622,2025-05-02,C0622,Amit,Male,41,Indore,Madhya Pradesh,Laptop,Electronics,2,55000.0,0,110000.0,UPI,3.9
+1623,2025-02-07,C0623,Pooja,Female,19,Jaipur,Rajasthan,Shoes,Fashion,3,3000.0,0,9000.0,Net Banking,3.1
+1624,2025-03-03,C0624,Rahul,Female,29,Bhopal,Madhya Pradesh,Laptop,Electronics,5,55000.0,20,220000.0,UPI,3.7
+1625,2025-01-13,C0625,Rahul,Female,40,Mumbai,Maharashtra,Watch,Accessories,1,4500.0,15,3825.0,Cash,4.5
+1626,2025-04-06,C0626,Anjali,Female,57,Bhopal,Madhya Pradesh,Shoes,Fashion,5,3000.0,10,13500.0,UPI,3.4
+1627,2025-03-24,C0627,Karan,Male,57,Indore,Madhya Pradesh,Headphones,Electronics,5,2000.0,20,8000.0,Cash,3.6
+1628,2025-05-09,C0628,Sneha,Male,23,Indore,Madhya Pradesh,Headphones,Electronics,5,2000.0,10,9000.0,Card,4.2
+1629,2025-05-20,C0629,Neha,Male,22,Bhopal,Madhya Pradesh,Mobile,Electronics,5,25000.0,5,118750.0,Card,3.4
+1630,2025-03-11,C0630,Rohit,Female,59,Mumbai,Maharashtra,Laptop,Electronics,3,55000.0,10,148500.0,Net Banking,4.4
+1631,2025-01-14,C0631,Sneha,Female,34,Indore,Madhya Pradesh,Rice,Grocery,2,1200.0,20,1920.0,Cash,4.9
+1632,2025-03-14,C0632,Vikas,Male,22,Indore,Madhya Pradesh,Headphones,Electronics,4,2000.0,5,7600.0,Card,3.7
+1633,2025-02-03,C0633,Priya,Male,30,Pune,Maharashtra,Shoes,Fashion,5,3000.0,5,14250.0,UPI,3.3
+1634,2025-02-26,C0634,Rahul,Female,19,Bhopal,Madhya Pradesh,Shoes,Fashion,5,3000.0,15,12750.0,Cash,3.2
+1635,2025-04-21,C0635,Sneha,Female,51,Mumbai,Maharashtra,Shoes,Fashion,1,3000.0,5,2850.0,Net Banking,4.3
+1636,2025-01-29,C0636,Anjali,Male,20,Pune,Maharashtra,Rice,Grocery,5,1200.0,20,4800.0,Card,4.5
+1637,2025-06-28,C0637,Rohit,Male,27,Indore,Madhya Pradesh,Laptop,Electronics,1,55000.0,0,55000.0,Card,2.6
+1638,2025-03-17,C0638,Sneha,Male,36,Jaipur,Rajasthan,Rice,Grocery,5,1200.0,5,5700.0,Cash,4.5
+1639,2025-06-17,C0639,Anjali,Male,31,Bhopal,Madhya Pradesh,Laptop,Electronics,4,55000.0,10,198000.0,Cash,4.3
+1640,2025-01-08,C0640,Sneha,Male,45,Indore,Madhya Pradesh,Watch,Accessories,5,4500.0,15,19125.0,UPI,4.3
+1641,2025-04-10,C0641,Pooja,Male,59,Mumbai,Maharashtra,Laptop,Electronics,4,55000.0,20,176000.0,Cash,3.0
+1642,2025-06-12,C0642,Rohit,Female,39,Pune,Maharashtra,Laptop,Electronics,5,55000.0,5,261250.0,Cash,2.5
+1643,2025-06-11,C0643,Sneha,Female,33,Indore,Madhya Pradesh,Watch,Accessories,2,4500.0,0,9000.0,UPI,4.7
+1644,2025-02-26,C0644,Pooja,Female,46,Indore,Madhya Pradesh,Watch,Accessories,2,4500.0,20,7200.0,Card,4.5
+1645,2025-02-05,C0645,Sneha,Female,53,Bhopal,Madhya Pradesh,Shoes,Fashion,3,3000.0,10,8100.0,Net Banking,3.3
+1646,2025-05-24,C0646,Neha,Male,47,Bhopal,Madhya Pradesh,Shoes,Fashion,5,3000.0,0,15000.0,Net Banking,3.7
+1647,2025-06-28,C0647,Amit,Male,33,Mumbai,Maharashtra,Rice,Grocery,5,1200.0,5,5700.0,Net Banking,4.8
+1648,2025-04-15,C0648,Sneha,Female,30,Delhi,Delhi,Headphones,Electronics,3,2000.0,15,5100.0,Net Banking,2.6
+1649,2025-03-15,C0649,Sneha,Female,56,Bhopal,Madhya Pradesh,Mobile,Electronics,4,25000.0,15,85000.0,Net Banking,4.9
+1650,2025-05-22,C0650,Rohit,Male,26,Bhopal,Madhya Pradesh,Mobile,Electronics,4,25000.0,10,90000.0,Net Banking,3.8
+1651,2025-02-20,C0651,Karan,Male,26,Pune,Maharashtra,Shoes,Fashion,3,3000.0,10,8100.0,Card,3.1
+1652,2025-02-11,C0652,Sneha,Female,59,Jaipur,Rajasthan,Shoes,Fashion,3,3000.0,10,8100.0,Net Banking,4.8
+1653,2025-06-10,C0653,Karan,Male,60,Mumbai,Maharashtra,Mobile,Electronics,2,25000.0,20,40000.0,Card,4.3
+1654,2025-02-15,C0654,Karan,Male,18,Indore,Madhya Pradesh,Rice,Grocery,5,1200.0,0,6000.0,UPI,4.6
+1655,2025-03-24,C0655,Karan,Female,31,Bhopal,Madhya Pradesh,Watch,Accessories,4,4500.0,0,18000.0,UPI,3.4
+1656,2025-04-18,C0656,Rahul,Female,18,Bhopal,Madhya Pradesh,Laptop,Electronics,2,55000.0,0,110000.0,Net Banking,2.8
+1657,2025-04-11,C0657,Sneha,Male,38,Jaipur,Rajasthan,Shoes,Fashion,5,3000.0,15,12750.0,Card,4.8
+1658,2025-02-02,C0658,Rohit,Male,59,Jaipur,Rajasthan,Mobile,Electronics,2,25000.0,20,40000.0,UPI,3.4
+1659,2025-04-15,C0659,Amit,Male,35,Delhi,Delhi,Mobile,Electronics,5,25000.0,15,106250.0,Cash,3.2
+1660,2025-02-10,C0660,Rohit,Female,38,Indore,Madhya Pradesh,Watch,Accessories,2,4500.0,5,8550.0,Cash,4.9
+1661,2025-02-03,C0661,Karan,Male,47,Indore,Madhya Pradesh,Watch,Accessories,5,4500.0,10,20250.0,Card,3.3
+1662,2025-04-22,C0662,Priya,Male,23,Pune,Maharashtra,Rice,Grocery,5,1200.0,15,5100.0,Net Banking,3.3
+1663,2025-04-07,C0663,Rohit,Female,36,Jaipur,Rajasthan,Rice,Grocery,5,1200.0,5,5700.0,Cash,3.7
+1664,2025-05-13,C0664,Neha,Female,55,Bhopal,Madhya Pradesh,Mobile,Electronics,5,25000.0,0,125000.0,Cash,3.0
+1665,2025-02-05,C0665,Neha,Female,51,Indore,Madhya Pradesh,Mobile,Electronics,2,25000.0,5,47500.0,Cash,3.8
+1666,2025-01-26,C0666,Neha,Female,21,Indore,Madhya Pradesh,Shoes,Fashion,4,3000.0,10,10800.0,UPI,3.6
+1667,2025-06-25,C0667,Priya,Male,23,Bhopal,Madhya Pradesh,Shoes,Fashion,1,3000.0,20,2400.0,Net Banking,3.2
+1668,2025-05-07,C0668,Sneha,Male,60,Mumbai,Maharashtra,Shoes,Fashion,4,3000.0,5,11400.0,Net Banking,4.8
+1669,2025-03-09,C0669,Rohit,Female,57,Delhi,Delhi,Headphones,Electronics,3,2000.0,15,5100.0,Cash,3.1
+1670,2025-03-01,C0670,Sneha,Female,30,Indore,Madhya Pradesh,Headphones,Electronics,3,2000.0,5,5700.0,Net Banking,4.8
+1671,2025-05-19,C0671,Anjali,Female,27,Mumbai,Maharashtra,Watch,Accessories,4,4500.0,0,18000.0,Net Banking,4.2
+1672,2025-05-04,C0672,Karan,Male,39,Jaipur,Rajasthan,Mobile,Electronics,1,25000.0,0,25000.0,Cash,2.6
+1673,2025-01-30,C0673,Sneha,Female,53,Jaipur,Rajasthan,Rice,Grocery,2,1200.0,15,2040.0,Card,2.8
+1674,2025-01-10,C0674,Rahul,Female,52,Pune,Maharashtra,Shoes,Fashion,4,3000.0,10,10800.0,Cash,3.9
+1675,2025-01-09,C0675,Anjali,Male,21,Delhi,Delhi,Headphones,Electronics,1,2000.0,0,2000.0,Card,4.7
+1676,2025-06-05,C0676,Pooja,Male,56,Delhi,Delhi,Rice,Grocery,1,1200.0,10,1080.0,Cash,3.2
+1677,2025-02-12,C0677,Pooja,Male,44,Delhi,Delhi,Watch,Accessories,1,4500.0,5,4275.0,Cash,3.7
+1678,2025-03-14,C0678,Anjali,Female,25,Mumbai,Maharashtra,Watch,Accessories,3,4500.0,0,13500.0,Net Banking,4.8
+1679,2025-06-25,C0679,Priya,Female,51,Pune,Maharashtra,Shoes,Fashion,5,3000.0,0,15000.0,Cash,3.0
+1680,2025-05-04,C0680,Amit,Female,55,Jaipur,Rajasthan,Headphones,Electronics,1,2000.0,0,2000.0,UPI,2.8
+1681,2025-06-19,C0681,Rahul,Male,54,Delhi,Delhi,Watch,Accessories,1,4500.0,15,3825.0,UPI,4.9
+1682,2025-04-26,C0682,Anjali,Male,20,Jaipur,Rajasthan,Watch,Accessories,2,4500.0,5,8550.0,Net Banking,4.1
+1683,2025-02-21,C0683,Sneha,Male,46,Jaipur,Rajasthan,Headphones,Electronics,1,2000.0,10,1800.0,Net Banking,2.9
+1684,2025-02-16,C0684,Amit,Female,45,Pune,Maharashtra,Watch,Accessories,5,4500.0,10,20250.0,Net Banking,4.8
+1685,2025-03-28,C0685,Anjali,Female,33,Jaipur,Rajasthan,Mobile,Electronics,3,25000.0,5,71250.0,Cash,3.7
+1686,2025-04-29,C0686,Rahul,Male,19,Jaipur,Rajasthan,Watch,Accessories,2,4500.0,10,8100.0,Net Banking,3.9
+1687,2025-06-15,C0687,Rahul,Male,22,Bhopal,Madhya Pradesh,Rice,Grocery,5,1200.0,5,5700.0,Card,5.0
+1688,2025-04-26,C0688,Karan,Male,58,Pune,Maharashtra,Shoes,Fashion,3,3000.0,0,9000.0,UPI,3.4
+1689,2025-06-03,C0689,Neha,Male,46,Indore,Madhya Pradesh,Mobile,Electronics,3,25000.0,15,63750.0,Card,3.1
+1690,2025-05-09,C0690,Amit,Male,55,Indore,Madhya Pradesh,Laptop,Electronics,3,55000.0,0,165000.0,Net Banking,3.6
+1691,2025-05-23,C0691,Rahul,Female,53,Pune,Maharashtra,Watch,Accessories,1,4500.0,20,3600.0,Cash,4.4
+1692,2025-04-14,C0692,Amit,Female,36,Indore,Madhya Pradesh,Watch,Accessories,4,4500.0,20,14400.0,Card,4.2
+1693,2025-02-14,C0693,Rahul,Male,55,Bhopal,Madhya Pradesh,Watch,Accessories,5,4500.0,20,18000.0,Card,2.6
+1694,2025-01-26,C0694,Rahul,Male,42,Pune,Maharashtra,Laptop,Electronics,4,55000.0,15,187000.0,Net Banking,3.5
+1695,2025-02-28,C0695,Vikas,Female,39,Pune,Maharashtra,Mobile,Electronics,1,25000.0,20,20000.0,Net Banking,3.4
+1696,2025-05-06,C0696,Amit,Female,29,Pune,Maharashtra,Mobile,Electronics,4,25000.0,20,80000.0,UPI,3.6
+1697,2025-06-05,C0697,Priya,Male,20,Delhi,Delhi,Headphones,Electronics,5,2000.0,20,8000.0,Card,3.7
+1698,2025-03-13,C0698,Vikas,Female,26,Pune,Maharashtra,Mobile,Electronics,4,25000.0,0,100000.0,UPI,4.0
+1699,2025-03-29,C0699,Karan,Female,57,Bhopal,Madhya Pradesh,Headphones,Electronics,5,2000.0,20,8000.0,Card,3.5
+1700,2025-04-28,C0700,Rahul,Female,48,Indore,Madhya Pradesh,Watch,Accessories,4,4500.0,10,16200.0,Net Banking,3.6
+1701,2025-02-28,C0701,Rohit,Male,28,Delhi,Delhi,Rice,Grocery,4,1200.0,15,4080.0,UPI,3.4
+1702,2025-05-30,C0702,Rohit,Male,27,Mumbai,Maharashtra,Rice,Grocery,1,1200.0,0,1200.0,UPI,4.5
+1703,2025-06-21,C0703,Pooja,Male,48,Indore,Madhya Pradesh,Watch,Accessories,5,4500.0,15,19125.0,UPI,3.5
+1704,2025-02-07,C0704,Priya,Male,23,Indore,Madhya Pradesh,Headphones,Electronics,1,2000.0,0,2000.0,Card,3.4
+1705,2025-03-20,C0705,Priya,Female,18,Bhopal,Madhya Pradesh,Watch,Accessories,3,4500.0,15,11475.0,Cash,3.7
+1706,2025-04-15,C0706,Rahul,Male,48,Pune,Maharashtra,Mobile,Electronics,1,25000.0,10,22500.0,Cash,4.7
+1707,2025-01-16,C0707,Rohit,Female,29,Jaipur,Rajasthan,Headphones,Electronics,2,2000.0,15,3400.0,Card,3.3
+1708,2025-05-26,C0708,Rahul,Female,60,Indore,Madhya Pradesh,Rice,Grocery,4,1200.0,15,4080.0,Cash,4.7
+1709,2025-02-05,C0709,Sneha,Female,44,Mumbai,Maharashtra,Shoes,Fashion,4,3000.0,10,10800.0,UPI,4.5
+1710,2025-05-21,C0710,Karan,Female,45,Mumbai,Maharashtra,Watch,Accessories,1,4500.0,15,3825.0,Cash,3.1
+1711,2025-06-19,C0711,Neha,Female,40,Bhopal,Madhya Pradesh,Watch,Accessories,1,4500.0,20,3600.0,UPI,3.1
+1712,2025-03-19,C0712,Neha,Female,58,Delhi,Delhi,Headphones,Electronics,1,2000.0,20,1600.0,Net Banking,3.8
+1713,2025-05-01,C0713,Sneha,Male,33,Mumbai,Maharashtra,Laptop,Electronics,1,55000.0,20,44000.0,Card,4.9
+1714,2025-06-18,C0714,Sneha,Female,33,Jaipur,Rajasthan,Shoes,Fashion,4,3000.0,0,12000.0,Cash,4.5
+1715,2025-06-07,C0715,Sneha,Female,59,Pune,Maharashtra,Laptop,Electronics,5,55000.0,0,275000.0,Net Banking,2.5
+1716,2025-06-09,C0716,Pooja,Male,55,Jaipur,Rajasthan,Watch,Accessories,4,4500.0,10,16200.0,Cash,3.5
+1717,2025-03-20,C0717,Amit,Male,30,Mumbai,Maharashtra,Laptop,Electronics,2,55000.0,15,93500.0,Card,4.4
+1718,2025-04-23,C0718,Neha,Female,26,Jaipur,Rajasthan,Rice,Grocery,5,1200.0,5,5700.0,UPI,2.8
+1719,2025-03-13,C0719,Karan,Female,46,Pune,Maharashtra,Laptop,Electronics,4,55000.0,15,187000.0,UPI,3.2
+1720,2025-04-20,C0720,Pooja,Female,38,Pune,Maharashtra,Watch,Accessories,5,4500.0,10,20250.0,UPI,4.6
+1721,2025-04-26,C0721,Sneha,Male,22,Pune,Maharashtra,Shoes,Fashion,1,3000.0,10,2700.0,Card,3.4
+1722,2025-05-26,C0722,Rohit,Female,57,Jaipur,Rajasthan,Mobile,Electronics,2,25000.0,5,47500.0,Card,4.7
+1723,2025-02-06,C0723,Priya,Female,50,Pune,Maharashtra,Laptop,Electronics,2,55000.0,20,88000.0,Cash,3.8
+1724,2025-01-26,C0724,Pooja,Female,48,Indore,Madhya Pradesh,Shoes,Fashion,5,3000.0,5,14250.0,UPI,4.2
+1725,2025-05-19,C0725,Rahul,Male,44,Mumbai,Maharashtra,Mobile,Electronics,2,25000.0,15,42500.0,Card,3.4
+1726,2025-06-02,C0726,Anjali,Male,54,Pune,Maharashtra,Shoes,Fashion,2,3000.0,20,4800.0,Cash,3.7
+1727,2025-05-09,C0727,Sneha,Male,30,Bhopal,Madhya Pradesh,Mobile,Electronics,2,25000.0,20,40000.0,Card,2.7
+1728,2025-04-05,C0728,Neha,Female,60,Delhi,Delhi,Rice,Grocery,5,1200.0,0,6000.0,UPI,4.8
+1729,2025-05-28,C0729,Amit,Female,51,Mumbai,Maharashtra,Headphones,Electronics,2,2000.0,5,3800.0,UPI,3.5
+1730,2025-06-29,C0730,Neha,Male,20,Bhopal,Madhya Pradesh,Laptop,Electronics,2,55000.0,5,104500.0,Cash,3.6
+1731,2025-01-27,C0731,Anjali,Male,45,Indore,Madhya Pradesh,Headphones,Electronics,2,2000.0,20,3200.0,Cash,3.9
+1732,2025-05-07,C0732,Rahul,Male,56,Indore,Madhya Pradesh,Mobile,Electronics,1,25000.0,15,21250.0,UPI,4.0
+1733,2025-05-13,C0733,Priya,Male,59,Jaipur,Rajasthan,Laptop,Electronics,2,55000.0,0,110000.0,Cash,2.8
+1734,2025-01-13,C0734,Neha,Male,49,Mumbai,Maharashtra,Shoes,Fashion,2,3000.0,5,5700.0,UPI,4.9
+1735,2025-04-07,C0735,Rohit,Female,33,Pune,Maharashtra,Watch,Accessories,2,4500.0,0,9000.0,Net Banking,3.2
+1736,2025-02-07,C0736,Pooja,Male,22,Jaipur,Rajasthan,Mobile,Electronics,5,25000.0,0,125000.0,Cash,4.5
+1737,2025-01-01,C0737,Amit,Male,31,Mumbai,Maharashtra,Watch,Accessories,4,4500.0,0,18000.0,Card,2.6
+1738,2025-03-29,C0738,Vikas,Male,19,Mumbai,Maharashtra,Shoes,Fashion,3,3000.0,0,9000.0,Net Banking,3.0
+1739,2025-01-03,C0739,Pooja,Male,37,Indore,Madhya Pradesh,Watch,Accessories,4,4500.0,20,14400.0,UPI,4.8
+1740,2025-02-16,C0740,Priya,Female,50,Mumbai,Maharashtra,Rice,Grocery,3,1200.0,5,3420.0,Net Banking,4.0
+1741,2025-04-22,C0741,Karan,Male,51,Bhopal,Madhya Pradesh,Shoes,Fashion,5,3000.0,20,12000.0,UPI,4.2
+1742,2025-02-05,C0742,Neha,Male,59,Jaipur,Rajasthan,Watch,Accessories,3,4500.0,20,10800.0,Net Banking,4.6
+1743,2025-02-18,C0743,Anjali,Male,54,Bhopal,Madhya Pradesh,Laptop,Electronics,5,55000.0,10,247500.0,Card,2.9
+1744,2025-06-21,C0744,Anjali,Male,34,Pune,Maharashtra,Headphones,Electronics,4,2000.0,5,7600.0,Cash,3.2
+1745,2025-03-31,C0745,Karan,Male,51,Mumbai,Maharashtra,Mobile,Electronics,1,25000.0,10,22500.0,Card,3.2
+1746,2025-02-01,C0746,Rohit,Male,28,Bhopal,Madhya Pradesh,Headphones,Electronics,4,2000.0,10,7200.0,Cash,2.6
+1747,2025-02-20,C0747,Rahul,Female,26,Delhi,Delhi,Watch,Accessories,3,4500.0,0,13500.0,UPI,2.9
+1748,2025-03-29,C0748,Neha,Female,50,Mumbai,Maharashtra,Laptop,Electronics,5,55000.0,0,275000.0,Cash,3.1
+1749,2025-06-09,C0749,Neha,Male,53,Pune,Maharashtra,Mobile,Electronics,2,25000.0,0,50000.0,UPI,4.8
+1750,2025-06-19,C0750,Karan,Male,41,Mumbai,Maharashtra,Headphones,Electronics,1,2000.0,0,2000.0,UPI,3.9
+1751,2025-05-01,C0751,Neha,Female,40,Mumbai,Maharashtra,Headphones,Electronics,5,2000.0,0,10000.0,Net Banking,2.9
+1752,2025-02-27,C0752,Rahul,Male,20,Pune,Maharashtra,Headphones,Electronics,4,2000.0,15,6800.0,Card,4.3
+1753,2025-03-25,C0753,Anjali,Male,49,Pune,Maharashtra,Watch,Accessories,1,4500.0,0,4500.0,Card,2.9
+1754,2025-01-26,C0754,Amit,Male,41,Bhopal,Madhya Pradesh,Mobile,Electronics,5,25000.0,10,112500.0,Card,4.0
+1755,2025-04-23,C0755,Priya,Male,57,Delhi,Delhi,Laptop,Electronics,4,55000.0,10,198000.0,UPI,3.4
+1756,2025-01-13,C0756,Rohit,Female,29,Delhi,Delhi,Rice,Grocery,4,1200.0,20,3840.0,Net Banking,4.5
+1757,2025-03-11,C0757,Anjali,Female,57,Indore,Madhya Pradesh,Headphones,Electronics,1,2000.0,0,2000.0,Net Banking,2.8
+1758,2025-02-21,C0758,Anjali,Female,32,Mumbai,Maharashtra,Headphones,Electronics,2,2000.0,10,3600.0,Net Banking,3.4
+1759,2025-05-18,C0759,Neha,Male,50,Indore,Madhya Pradesh,Rice,Grocery,5,1200.0,15,5100.0,Cash,4.7
+1760,2025-03-23,C0760,Amit,Male,30,Jaipur,Rajasthan,Watch,Accessories,5,4500.0,5,21375.0,Net Banking,5.0
+1761,2025-02-17,C0761,Sneha,Female,54,Jaipur,Rajasthan,Rice,Grocery,3,1200.0,20,2880.0,Net Banking,3.0
+1762,2025-05-19,C0762,Vikas,Female,50,Delhi,Delhi,Headphones,Electronics,4,2000.0,5,7600.0,Card,2.8
+1763,2025-05-16,C0763,Rahul,Female,20,Jaipur,Rajasthan,Rice,Grocery,5,1200.0,20,4800.0,Cash,5.0
+1764,2025-03-14,C0764,Priya,Female,49,Indore,Madhya Pradesh,Rice,Grocery,4,1200.0,15,4080.0,UPI,2.5
+1765,2025-05-29,C0765,Pooja,Male,19,Bhopal,Madhya Pradesh,Laptop,Electronics,4,55000.0,15,187000.0,Net Banking,4.5
+1766,2025-05-04,C0766,Rahul,Female,46,Indore,Madhya Pradesh,Watch,Accessories,1,4500.0,5,4275.0,UPI,3.7
+1767,2025-02-19,C0767,Neha,Male,26,Pune,Maharashtra,Watch,Accessories,3,4500.0,20,10800.0,Cash,3.7
+1768,2025-05-30,C0768,Rohit,Male,47,Pune,Maharashtra,Rice,Grocery,1,1200.0,5,1140.0,Cash,3.6
+1769,2025-04-16,C0769,Neha,Male,34,Bhopal,Madhya Pradesh,Headphones,Electronics,5,2000.0,20,8000.0,Cash,3.4
+1770,2025-02-23,C0770,Rahul,Female,45,Indore,Madhya Pradesh,Shoes,Fashion,4,3000.0,10,10800.0,UPI,3.3
+1771,2025-03-17,C0771,Priya,Female,27,Mumbai,Maharashtra,Headphones,Electronics,3,2000.0,10,5400.0,Cash,5.0
+1772,2025-01-27,C0772,Neha,Male,24,Pune,Maharashtra,Shoes,Fashion,1,3000.0,20,2400.0,UPI,2.6
+1773,2025-03-19,C0773,Anjali,Female,21,Bhopal,Madhya Pradesh,Shoes,Fashion,3,3000.0,20,7200.0,UPI,4.6
+1774,2025-05-25,C0774,Neha,Male,31,Delhi,Delhi,Rice,Grocery,5,1200.0,10,5400.0,Cash,3.6
+1775,2025-03-28,C0775,Karan,Male,20,Bhopal,Madhya Pradesh,Shoes,Fashion,5,3000.0,20,12000.0,UPI,3.2
+1776,2025-03-05,C0776,Rahul,Female,50,Mumbai,Maharashtra,Shoes,Fashion,2,3000.0,10,5400.0,Net Banking,3.8
+1777,2025-02-02,C0777,Vikas,Male,46,Mumbai,Maharashtra,Shoes,Fashion,3,3000.0,10,8100.0,UPI,3.3
+1778,2025-02-02,C0778,Vikas,Female,53,Delhi,Delhi,Mobile,Electronics,2,25000.0,15,42500.0,Card,3.3
+1779,2025-06-07,C0779,Amit,Male,21,Delhi,Delhi,Shoes,Fashion,2,3000.0,10,5400.0,Net Banking,4.0
+1780,2025-03-20,C0780,Sneha,Male,51,Pune,Maharashtra,Laptop,Electronics,4,55000.0,10,198000.0,UPI,4.5
+1781,2025-03-16,C0781,Priya,Male,52,Mumbai,Maharashtra,Watch,Accessories,2,4500.0,10,8100.0,Net Banking,4.6
+1782,2025-05-25,C0782,Pooja,Female,34,Pune,Maharashtra,Watch,Accessories,4,4500.0,10,16200.0,Net Banking,4.8
+1783,2025-02-17,C0783,Amit,Male,23,Indore,Madhya Pradesh,Mobile,Electronics,5,25000.0,10,112500.0,Cash,2.8
+1784,2025-03-09,C0784,Rahul,Male,28,Indore,Madhya Pradesh,Shoes,Fashion,5,3000.0,0,15000.0,Net Banking,4.6
+1785,2025-06-02,C0785,Karan,Female,56,Jaipur,Rajasthan,Laptop,Electronics,3,55000.0,20,132000.0,Card,4.0
+1786,2025-03-13,C0786,Neha,Female,21,Mumbai,Maharashtra,Mobile,Electronics,4,25000.0,0,100000.0,UPI,4.4
+1787,2025-01-04,C0787,Amit,Male,25,Mumbai,Maharashtra,Rice,Grocery,1,1200.0,0,1200.0,Card,4.0
+1788,2025-04-24,C0788,Anjali,Male,19,Pune,Maharashtra,Laptop,Electronics,4,55000.0,20,176000.0,Card,2.8
+1789,2025-05-08,C0789,Sneha,Female,60,Bhopal,Madhya Pradesh,Shoes,Fashion,2,3000.0,10,5400.0,Net Banking,4.5
+1790,2025-03-06,C0790,Neha,Female,47,Mumbai,Maharashtra,Shoes,Fashion,3,3000.0,10,8100.0,Cash,4.3
+1791,2025-03-24,C0791,Priya,Male,47,Bhopal,Madhya Pradesh,Mobile,Electronics,2,25000.0,15,42500.0,UPI,4.3
+1792,2025-01-18,C0792,Vikas,Male,55,Mumbai,Maharashtra,Watch,Accessories,1,4500.0,20,3600.0,UPI,2.9
+1793,2025-03-17,C0793,Rahul,Female,40,Delhi,Delhi,Watch,Accessories,3,4500.0,5,12825.0,Card,3.7
+1794,2025-01-28,C0794,Amit,Male,49,Jaipur,Rajasthan,Rice,Grocery,2,1200.0,20,1920.0,Cash,4.7
+1795,2025-01-23,C0795,Sneha,Male,53,Indore,Madhya Pradesh,Rice,Grocery,4,1200.0,5,4560.0,Net Banking,3.0
+1796,2025-06-11,C0796,Neha,Female,43,Pune,Maharashtra,Mobile,Electronics,5,25000.0,15,106250.0,Net Banking,2.9
+1797,2025-05-15,C0797,Pooja,Male,23,Bhopal,Madhya Pradesh,Laptop,Electronics,5,55000.0,0,275000.0,Card,4.1
+1798,2025-02-23,C0798,Rohit,Female,38,Delhi,Delhi,Shoes,Fashion,5,3000.0,10,13500.0,Cash,3.1
+1799,2025-06-28,C0799,Karan,Male,37,Mumbai,Maharashtra,Laptop,Electronics,1,55000.0,15,46750.0,UPI,3.0
+1800,2025-03-02,C0800,Anjali,Female,30,Mumbai,Maharashtra,Rice,Grocery,2,1200.0,15,2040.0,UPI,2.6
+1801,2025-06-18,C0801,Vikas,Male,57,Bhopal,Madhya Pradesh,Shoes,Fashion,3,3000.0,15,7650.0,Card,3.6
+1802,2025-03-19,C0802,Karan,Male,26,Pune,Maharashtra,Laptop,Electronics,5,55000.0,0,275000.0,Net Banking,4.1
+1803,2025-03-20,C0803,Pooja,Male,22,Pune,Maharashtra,Watch,Accessories,1,4500.0,15,3825.0,UPI,4.8
+1804,2025-06-19,C0804,Karan,Female,49,Pune,Maharashtra,Watch,Accessories,5,4500.0,0,22500.0,UPI,2.9
+1805,2025-01-01,C0805,Priya,Male,52,Bhopal,Madhya Pradesh,Rice,Grocery,2,1200.0,10,2160.0,Net Banking,3.6
+1806,2025-05-05,C0806,Rohit,Male,55,Indore,Madhya Pradesh,Rice,Grocery,4,1200.0,0,4800.0,Cash,4.2
+1807,2025-02-15,C0807,Rahul,Male,56,Delhi,Delhi,Rice,Grocery,4,1200.0,10,4320.0,Net Banking,4.3
+1808,2025-02-08,C0808,Karan,Female,30,Mumbai,Maharashtra,Watch,Accessories,1,4500.0,20,3600.0,Net Banking,4.7
+1809,2025-04-06,C0809,Amit,Female,24,Indore,Madhya Pradesh,Laptop,Electronics,4,55000.0,10,198000.0,Net Banking,4.9
+1810,2025-04-10,C0810,Karan,Female,58,Pune,Maharashtra,Shoes,Fashion,2,3000.0,10,5400.0,Net Banking,3.3
+1811,2025-02-28,C0811,Anjali,Female,37,Mumbai,Maharashtra,Laptop,Electronics,1,55000.0,15,46750.0,Card,4.2
+1812,2025-02-21,C0812,Anjali,Female,42,Delhi,Delhi,Mobile,Electronics,2,25000.0,0,50000.0,Cash,2.6
+1813,2025-06-22,C0813,Vikas,Male,21,Jaipur,Rajasthan,Mobile,Electronics,2,25000.0,15,42500.0,UPI,3.9
+1814,2025-02-27,C0814,Neha,Male,41,Indore,Madhya Pradesh,Mobile,Electronics,1,25000.0,10,22500.0,Net Banking,2.9
+1815,2025-03-20,C0815,Karan,Male,50,Pune,Maharashtra,Mobile,Electronics,1,25000.0,15,21250.0,Cash,4.7
+1816,2025-01-07,C0816,Anjali,Female,53,Jaipur,Rajasthan,Mobile,Electronics,3,25000.0,20,60000.0,Cash,3.0
+1817,2025-03-02,C0817,Priya,Female,54,Bhopal,Madhya Pradesh,Laptop,Electronics,3,55000.0,5,156750.0,Card,2.5
+1818,2025-03-14,C0818,Vikas,Female,39,Jaipur,Rajasthan,Shoes,Fashion,1,3000.0,5,2850.0,Card,2.8
+1819,2025-03-12,C0819,Anjali,Female,60,Mumbai,Maharashtra,Watch,Accessories,3,4500.0,10,12150.0,Card,4.4
+1820,2025-01-04,C0820,Amit,Male,19,Delhi,Delhi,Laptop,Electronics,5,55000.0,15,233750.0,Card,4.5
+1821,2025-03-28,C0821,Karan,Male,38,Bhopal,Madhya Pradesh,Shoes,Fashion,5,3000.0,15,12750.0,Card,3.4
+1822,2025-02-17,C0822,Anjali,Male,26,Mumbai,Maharashtra,Mobile,Electronics,2,25000.0,10,45000.0,Cash,3.1
+1823,2025-01-27,C0823,Karan,Male,53,Indore,Madhya Pradesh,Mobile,Electronics,2,25000.0,15,42500.0,Net Banking,2.6
+1824,2025-02-05,C0824,Rahul,Male,46,Bhopal,Madhya Pradesh,Rice,Grocery,1,1200.0,15,1020.0,Net Banking,3.4
+1825,2025-01-13,C0825,Vikas,Female,18,Delhi,Delhi,Headphones,Electronics,3,2000.0,10,5400.0,Net Banking,2.8
+1826,2025-06-10,C0826,Rahul,Female,19,Jaipur,Rajasthan,Mobile,Electronics,4,25000.0,0,100000.0,Card,3.2
+1827,2025-02-11,C0827,Priya,Female,37,Jaipur,Rajasthan,Rice,Grocery,5,1200.0,15,5100.0,Card,3.9
+1828,2025-06-15,C0828,Anjali,Female,54,Jaipur,Rajasthan,Mobile,Electronics,4,25000.0,5,95000.0,UPI,2.6
+1829,2025-02-14,C0829,Vikas,Female,23,Indore,Madhya Pradesh,Laptop,Electronics,3,55000.0,10,148500.0,Card,3.2
+1830,2025-01-04,C0830,Pooja,Male,29,Jaipur,Rajasthan,Watch,Accessories,1,4500.0,5,4275.0,Cash,3.4
+1831,2025-03-21,C0831,Amit,Female,37,Jaipur,Rajasthan,Headphones,Electronics,4,2000.0,10,7200.0,UPI,3.2
+1832,2025-04-21,C0832,Rohit,Male,57,Bhopal,Madhya Pradesh,Laptop,Electronics,5,55000.0,10,247500.0,Net Banking,4.0
+1833,2025-02-27,C0833,Amit,Female,21,Jaipur,Rajasthan,Rice,Grocery,1,1200.0,10,1080.0,UPI,3.5
+1834,2025-06-11,C0834,Vikas,Male,41,Bhopal,Madhya Pradesh,Laptop,Electronics,4,55000.0,15,187000.0,Card,4.5
+1835,2025-04-29,C0835,Priya,Female,43,Jaipur,Rajasthan,Headphones,Electronics,3,2000.0,0,6000.0,UPI,3.3
+1836,2025-06-06,C0836,Rohit,Female,34,Pune,Maharashtra,Watch,Accessories,3,4500.0,0,13500.0,UPI,2.7
+1837,2025-05-27,C0837,Anjali,Female,53,Mumbai,Maharashtra,Rice,Grocery,2,1200.0,15,2040.0,Cash,4.1
+1838,2025-04-03,C0838,Priya,Male,36,Indore,Madhya Pradesh,Rice,Grocery,2,1200.0,10,2160.0,UPI,5.0
+1839,2025-05-01,C0839,Priya,Male,38,Jaipur,Rajasthan,Laptop,Electronics,3,55000.0,20,132000.0,Net Banking,3.4
+1840,2025-06-18,C0840,Sneha,Female,57,Jaipur,Rajasthan,Headphones,Electronics,1,2000.0,15,1700.0,Net Banking,4.5
+1841,2025-05-11,C0841,Vikas,Female,20,Indore,Madhya Pradesh,Headphones,Electronics,4,2000.0,20,6400.0,Cash,3.0
+1842,2025-01-26,C0842,Rahul,Male,45,Indore,Madhya Pradesh,Watch,Accessories,1,4500.0,5,4275.0,Card,3.9
+1843,2025-03-20,C0843,Neha,Male,42,Mumbai,Maharashtra,Mobile,Electronics,4,25000.0,20,80000.0,Cash,3.0
+1844,2025-04-27,C0844,Sneha,Male,25,Jaipur,Rajasthan,Watch,Accessories,1,4500.0,0,4500.0,UPI,4.5
+1845,2025-05-20,C0845,Rohit,Female,54,Jaipur,Rajasthan,Mobile,Electronics,1,25000.0,20,20000.0,Net Banking,2.5
+1846,2025-01-18,C0846,Amit,Female,47,Delhi,Delhi,Shoes,Fashion,2,3000.0,20,4800.0,Net Banking,3.8
+1847,2025-01-30,C0847,Rahul,Female,19,Jaipur,Rajasthan,Watch,Accessories,2,4500.0,10,8100.0,Card,3.5
+1848,2025-03-25,C0848,Rahul,Female,31,Indore,Madhya Pradesh,Watch,Accessories,4,4500.0,10,16200.0,Cash,4.7
+1849,2025-01-13,C0849,Pooja,Female,27,Pune,Maharashtra,Shoes,Fashion,3,3000.0,10,8100.0,UPI,3.0
+1850,2025-02-15,C0850,Pooja,Female,27,Indore,Madhya Pradesh,Mobile,Electronics,5,25000.0,15,106250.0,Card,4.9
+1851,2025-03-24,C0851,Neha,Male,19,Pune,Maharashtra,Rice,Grocery,1,1200.0,0,1200.0,UPI,3.2
+1852,2025-05-06,C0852,Karan,Female,31,Jaipur,Rajasthan,Shoes,Fashion,3,3000.0,0,9000.0,UPI,2.8
+1853,2025-04-09,C0853,Amit,Female,53,Mumbai,Maharashtra,Mobile,Electronics,5,25000.0,15,106250.0,UPI,4.7
+1854,2025-06-18,C0854,Priya,Female,45,Jaipur,Rajasthan,Mobile,Electronics,5,25000.0,20,100000.0,Cash,3.5
+1855,2025-03-26,C0855,Rahul,Female,39,Jaipur,Rajasthan,Shoes,Fashion,4,3000.0,5,11400.0,Cash,4.8
+1856,2025-06-22,C0856,Pooja,Male,29,Indore,Madhya Pradesh,Shoes,Fashion,4,3000.0,15,10200.0,UPI,4.3
+1857,2025-05-01,C0857,Amit,Male,27,Bhopal,Madhya Pradesh,Mobile,Electronics,1,25000.0,5,23750.0,Card,3.5
+1858,2025-03-02,C0858,Rahul,Female,28,Jaipur,Rajasthan,Mobile,Electronics,4,25000.0,5,95000.0,Cash,2.8
+1859,2025-04-03,C0859,Sneha,Female,29,Jaipur,Rajasthan,Watch,Accessories,3,4500.0,15,11475.0,Cash,4.3
+1860,2025-05-05,C0860,Vikas,Female,47,Pune,Maharashtra,Watch,Accessories,4,4500.0,20,14400.0,Net Banking,4.3
+1861,2025-06-23,C0861,Karan,Male,22,Bhopal,Madhya Pradesh,Laptop,Electronics,4,55000.0,15,187000.0,Card,3.7
+1862,2025-01-05,C0862,Pooja,Female,27,Pune,Maharashtra,Shoes,Fashion,5,3000.0,0,15000.0,Cash,3.0
+1863,2025-03-21,C0863,Karan,Female,51,Mumbai,Maharashtra,Rice,Grocery,2,1200.0,10,2160.0,UPI,4.6
+1864,2025-06-25,C0864,Rahul,Female,42,Delhi,Delhi,Laptop,Electronics,3,55000.0,10,148500.0,Cash,2.5
+1865,2025-03-13,C0865,Rohit,Male,57,Jaipur,Rajasthan,Laptop,Electronics,4,55000.0,10,198000.0,Cash,4.1
+1866,2025-01-20,C0866,Vikas,Female,27,Bhopal,Madhya Pradesh,Headphones,Electronics,5,2000.0,15,8500.0,UPI,3.4
+1867,2025-03-18,C0867,Rahul,Female,29,Pune,Maharashtra,Mobile,Electronics,1,25000.0,5,23750.0,Card,3.0
+1868,2025-03-21,C0868,Rahul,Female,39,Bhopal,Madhya Pradesh,Shoes,Fashion,1,3000.0,0,3000.0,Net Banking,4.2
+1869,2025-04-29,C0869,Neha,Male,54,Delhi,Delhi,Headphones,Electronics,5,2000.0,20,8000.0,Net Banking,4.6
+1870,2025-01-17,C0870,Neha,Female,19,Jaipur,Rajasthan,Watch,Accessories,4,4500.0,15,15300.0,Cash,4.9
+1871,2025-06-03,C0871,Vikas,Male,42,Mumbai,Maharashtra,Laptop,Electronics,1,55000.0,15,46750.0,UPI,3.2
+1872,2025-02-06,C0872,Amit,Male,34,Mumbai,Maharashtra,Laptop,Electronics,2,55000.0,15,93500.0,UPI,2.5
+1873,2025-02-27,C0873,Vikas,Female,55,Pune,Maharashtra,Mobile,Electronics,3,25000.0,20,60000.0,Net Banking,4.5
+1874,2025-03-19,C0874,Rahul,Female,50,Mumbai,Maharashtra,Shoes,Fashion,1,3000.0,10,2700.0,Card,3.4
+1875,2025-01-10,C0875,Amit,Male,45,Indore,Madhya Pradesh,Mobile,Electronics,2,25000.0,20,40000.0,UPI,3.4
+1876,2025-03-09,C0876,Neha,Male,49,Bhopal,Madhya Pradesh,Watch,Accessories,5,4500.0,10,20250.0,Card,3.5
+1877,2025-04-22,C0877,Neha,Male,52,Indore,Madhya Pradesh,Watch,Accessories,4,4500.0,10,16200.0,Net Banking,2.5
+1878,2025-05-01,C0878,Amit,Female,22,Bhopal,Madhya Pradesh,Headphones,Electronics,5,2000.0,0,10000.0,Card,3.8
+1879,2025-03-10,C0879,Vikas,Male,21,Jaipur,Rajasthan,Shoes,Fashion,2,3000.0,15,5100.0,Card,2.9
+1880,2025-06-27,C0880,Rohit,Female,28,Indore,Madhya Pradesh,Watch,Accessories,1,4500.0,20,3600.0,Card,4.4
+1881,2025-02-05,C0881,Pooja,Female,60,Bhopal,Madhya Pradesh,Shoes,Fashion,5,3000.0,10,13500.0,Cash,4.9
+1882,2025-03-17,C0882,Rohit,Female,31,Pune,Maharashtra,Shoes,Fashion,3,3000.0,15,7650.0,Net Banking,2.5
+1883,2025-06-29,C0883,Neha,Female,49,Indore,Madhya Pradesh,Watch,Accessories,2,4500.0,10,8100.0,UPI,4.7
+1884,2025-02-24,C0884,Priya,Female,47,Delhi,Delhi,Laptop,Electronics,3,55000.0,5,156750.0,Cash,3.8
+1885,2025-01-13,C0885,Neha,Male,28,Jaipur,Rajasthan,Watch,Accessories,4,4500.0,0,18000.0,Cash,4.7
+1886,2025-01-16,C0886,Vikas,Male,26,Jaipur,Rajasthan,Mobile,Electronics,3,25000.0,10,67500.0,Net Banking,3.6
+1887,2025-06-30,C0887,Pooja,Male,44,Jaipur,Rajasthan,Watch,Accessories,2,4500.0,5,8550.0,Cash,3.7
+1888,2025-04-19,C0888,Rahul,Female,42,Pune,Maharashtra,Laptop,Electronics,3,55000.0,0,165000.0,Card,4.7
+1889,2025-06-07,C0889,Rahul,Female,53,Bhopal,Madhya Pradesh,Mobile,Electronics,2,25000.0,5,47500.0,UPI,3.0
+1890,2025-06-16,C0890,Anjali,Male,37,Pune,Maharashtra,Shoes,Fashion,5,3000.0,20,12000.0,Net Banking,3.7
+1891,2025-01-21,C0891,Rohit,Male,43,Delhi,Delhi,Rice,Grocery,4,1200.0,20,3840.0,UPI,3.4
+1892,2025-05-22,C0892,Rahul,Female,39,Indore,Madhya Pradesh,Rice,Grocery,3,1200.0,0,3600.0,Net Banking,5.0
+1893,2025-05-24,C0893,Pooja,Male,28,Delhi,Delhi,Headphones,Electronics,3,2000.0,20,4800.0,UPI,3.0
+1894,2025-03-02,C0894,Rohit,Male,56,Bhopal,Madhya Pradesh,Headphones,Electronics,4,2000.0,10,7200.0,UPI,2.9
+1895,2025-03-16,C0895,Rahul,Male,19,Indore,Madhya Pradesh,Shoes,Fashion,4,3000.0,5,11400.0,Net Banking,2.9
+1896,2025-02-27,C0896,Vikas,Male,31,Bhopal,Madhya Pradesh,Rice,Grocery,5,1200.0,10,5400.0,UPI,4.9
+1897,2025-05-01,C0897,Rohit,Female,44,Pune,Maharashtra,Shoes,Fashion,4,3000.0,0,12000.0,Card,3.5
+1898,2025-04-05,C0898,Vikas,Male,47,Delhi,Delhi,Mobile,Electronics,3,25000.0,0,75000.0,Card,2.9
+1899,2025-01-07,C0899,Priya,Female,38,Jaipur,Rajasthan,Watch,Accessories,2,4500.0,5,8550.0,Card,3.5
+1900,2025-05-29,C0900,Pooja,Female,58,Indore,Madhya Pradesh,Shoes,Fashion,1,3000.0,5,2850.0,Card,2.7
+1901,2025-05-05,C0901,Priya,Male,49,Delhi,Delhi,Rice,Grocery,3,1200.0,15,3060.0,UPI,4.6
+1902,2025-03-11,C0902,Amit,Female,33,Jaipur,Rajasthan,Watch,Accessories,5,4500.0,20,18000.0,Net Banking,2.9
+1903,2025-03-06,C0903,Priya,Female,26,Bhopal,Madhya Pradesh,Rice,Grocery,5,1200.0,10,5400.0,UPI,3.9
+1904,2025-01-24,C0904,Priya,Male,31,Bhopal,Madhya Pradesh,Mobile,Electronics,3,25000.0,15,63750.0,UPI,3.6
+1905,2025-01-02,C0905,Anjali,Female,25,Indore,Madhya Pradesh,Headphones,Electronics,2,2000.0,5,3800.0,UPI,3.1
+1906,2025-05-20,C0906,Priya,Female,28,Mumbai,Maharashtra,Rice,Grocery,3,1200.0,15,3060.0,Card,3.4
+1907,2025-06-16,C0907,Pooja,Female,55,Delhi,Delhi,Mobile,Electronics,2,25000.0,15,42500.0,Cash,3.5
+1908,2025-03-14,C0908,Priya,Female,31,Indore,Madhya Pradesh,Shoes,Fashion,2,3000.0,5,5700.0,Cash,4.8
+1909,2025-02-22,C0909,Amit,Female,44,Indore,Madhya Pradesh,Rice,Grocery,5,1200.0,0,6000.0,Net Banking,3.9
+1910,2025-04-26,C0910,Priya,Female,57,Mumbai,Maharashtra,Headphones,Electronics,5,2000.0,20,8000.0,Cash,4.6
+1911,2025-06-18,C0911,Vikas,Male,53,Bhopal,Madhya Pradesh,Mobile,Electronics,3,25000.0,0,75000.0,Cash,3.3
+1912,2025-03-28,C0912,Rohit,Female,39,Delhi,Delhi,Headphones,Electronics,2,2000.0,20,3200.0,UPI,4.2
+1913,2025-04-30,C0913,Sneha,Male,45,Jaipur,Rajasthan,Mobile,Electronics,2,25000.0,20,40000.0,Cash,2.8
+1914,2025-01-24,C0914,Anjali,Male,27,Mumbai,Maharashtra,Watch,Accessories,5,4500.0,5,21375.0,Cash,4.5
+1915,2025-04-16,C0915,Sneha,Male,37,Jaipur,Rajasthan,Laptop,Electronics,1,55000.0,15,46750.0,Cash,3.2
+1916,2025-05-18,C0916,Neha,Male,54,Jaipur,Rajasthan,Watch,Accessories,2,4500.0,0,9000.0,UPI,3.1
+1917,2025-06-30,C0917,Pooja,Female,48,Mumbai,Maharashtra,Watch,Accessories,5,4500.0,5,21375.0,Net Banking,3.9
+1918,2025-02-08,C0918,Rohit,Female,38,Indore,Madhya Pradesh,Shoes,Fashion,2,3000.0,20,4800.0,Card,3.2
+1919,2025-04-20,C0919,Anjali,Male,60,Indore,Madhya Pradesh,Headphones,Electronics,1,2000.0,20,1600.0,Cash,3.5
+1920,2025-04-28,C0920,Pooja,Male,46,Mumbai,Maharashtra,Watch,Accessories,1,4500.0,20,3600.0,Net Banking,4.0
+1921,2025-03-18,C0921,Anjali,Female,51,Indore,Madhya Pradesh,Mobile,Electronics,3,25000.0,15,63750.0,UPI,4.5
+1922,2025-05-14,C0922,Vikas,Male,29,Bhopal,Madhya Pradesh,Shoes,Fashion,1,3000.0,20,2400.0,UPI,3.0
+1923,2025-03-01,C0923,Priya,Female,26,Delhi,Delhi,Shoes,Fashion,4,3000.0,15,10200.0,UPI,3.6
+1924,2025-05-08,C0924,Amit,Female,58,Bhopal,Madhya Pradesh,Watch,Accessories,1,4500.0,0,4500.0,UPI,4.1
+1925,2025-06-03,C0925,Neha,Male,21,Mumbai,Maharashtra,Rice,Grocery,4,1200.0,10,4320.0,Cash,3.8
+1926,2025-04-26,C0926,Pooja,Female,23,Jaipur,Rajasthan,Mobile,Electronics,4,25000.0,20,80000.0,Cash,3.2
+1927,2025-01-09,C0927,Neha,Female,41,Delhi,Delhi,Mobile,Electronics,4,25000.0,15,85000.0,Cash,3.3
+1928,2025-01-13,C0928,Priya,Female,18,Indore,Madhya Pradesh,Watch,Accessories,4,4500.0,15,15300.0,Net Banking,2.9
+1929,2025-04-10,C0929,Priya,Female,40,Mumbai,Maharashtra,Watch,Accessories,1,4500.0,15,3825.0,Net Banking,3.6
+1930,2025-03-04,C0930,Rahul,Male,24,Indore,Madhya Pradesh,Headphones,Electronics,1,2000.0,0,2000.0,Card,2.9
+1931,2025-01-25,C0931,Sneha,Male,50,Jaipur,Rajasthan,Rice,Grocery,1,1200.0,5,1140.0,Net Banking,4.2
+1932,2025-05-07,C0932,Rahul,Female,25,Pune,Maharashtra,Shoes,Fashion,2,3000.0,20,4800.0,Cash,3.5
+1933,2025-01-29,C0933,Vikas,Male,41,Bhopal,Madhya Pradesh,Rice,Grocery,5,1200.0,20,4800.0,Card,4.1
+1934,2025-02-19,C0934,Rahul,Female,37,Bhopal,Madhya Pradesh,Watch,Accessories,4,4500.0,0,18000.0,UPI,3.8
+1935,2025-01-22,C0935,Rohit,Female,59,Delhi,Delhi,Mobile,Electronics,1,25000.0,10,22500.0,Card,3.5
+1936,2025-02-01,C0936,Vikas,Female,26,Jaipur,Rajasthan,Laptop,Electronics,3,55000.0,0,165000.0,UPI,4.9
+1937,2025-05-18,C0937,Priya,Male,28,Delhi,Delhi,Watch,Accessories,2,4500.0,20,7200.0,Card,3.4
+1938,2025-03-28,C0938,Amit,Male,54,Mumbai,Maharashtra,Mobile,Electronics,3,25000.0,15,63750.0,Net Banking,3.7
+1939,2025-04-27,C0939,Priya,Male,27,Pune,Maharashtra,Laptop,Electronics,3,55000.0,15,140250.0,Card,2.9
+1940,2025-05-30,C0940,Rohit,Male,54,Pune,Maharashtra,Watch,Accessories,2,4500.0,20,7200.0,Net Banking,3.1
+1941,2025-05-28,C0941,Priya,Male,31,Pune,Maharashtra,Watch,Accessories,3,4500.0,15,11475.0,Cash,4.5
+1942,2025-05-07,C0942,Pooja,Male,42,Bhopal,Madhya Pradesh,Shoes,Fashion,2,3000.0,5,5700.0,Cash,3.9
+1943,2025-05-08,C0943,Neha,Female,35,Bhopal,Madhya Pradesh,Rice,Grocery,1,1200.0,10,1080.0,UPI,4.9
+1944,2025-05-23,C0944,Anjali,Male,23,Jaipur,Rajasthan,Rice,Grocery,5,1200.0,15,5100.0,Cash,2.7
+1945,2025-03-13,C0945,Rohit,Female,52,Jaipur,Rajasthan,Shoes,Fashion,3,3000.0,5,8550.0,Cash,4.6
+1946,2025-06-24,C0946,Rohit,Male,26,Bhopal,Madhya Pradesh,Watch,Accessories,1,4500.0,0,4500.0,Card,4.4
+1947,2025-06-10,C0947,Rahul,Female,45,Jaipur,Rajasthan,Headphones,Electronics,4,2000.0,0,8000.0,Card,4.1
+1948,2025-02-28,C0948,Rohit,Male,55,Bhopal,Madhya Pradesh,Mobile,Electronics,2,25000.0,15,42500.0,Net Banking,4.2
+1949,2025-02-22,C0949,Sneha,Female,44,Mumbai,Maharashtra,Headphones,Electronics,5,2000.0,15,8500.0,Net Banking,4.4
+1950,2025-06-23,C0950,Priya,Female,18,Indore,Madhya Pradesh,Headphones,Electronics,3,2000.0,20,4800.0,Net Banking,4.1
+1951,2025-02-15,C0951,Rohit,Female,26,Indore,Madhya Pradesh,Watch,Accessories,2,4500.0,20,7200.0,Net Banking,3.8
+1952,2025-04-03,C0952,Neha,Female,59,Jaipur,Rajasthan,Mobile,Electronics,3,25000.0,15,63750.0,Card,2.8
+1953,2025-03-13,C0953,Amit,Male,52,Pune,Maharashtra,Watch,Accessories,4,4500.0,0,18000.0,Cash,4.8
+1954,2025-04-08,C0954,Rahul,Male,57,Jaipur,Rajasthan,Laptop,Electronics,2,55000.0,20,88000.0,Card,4.8
+1955,2025-05-26,C0955,Rahul,Male,46,Jaipur,Rajasthan,Laptop,Electronics,2,55000.0,5,104500.0,Card,4.0
+1956,2025-05-07,C0956,Pooja,Male,36,Jaipur,Rajasthan,Mobile,Electronics,4,25000.0,20,80000.0,Card,4.2
+1957,2025-02-01,C0957,Rohit,Male,53,Indore,Madhya Pradesh,Shoes,Fashion,1,3000.0,0,3000.0,UPI,3.5
+1958,2025-01-31,C0958,Karan,Male,51,Mumbai,Maharashtra,Headphones,Electronics,4,2000.0,0,8000.0,Card,4.0
+1959,2025-04-13,C0959,Rohit,Female,53,Bhopal,Madhya Pradesh,Watch,Accessories,1,4500.0,5,4275.0,Card,3.0
+1960,2025-04-27,C0960,Pooja,Male,41,Pune,Maharashtra,Rice,Grocery,3,1200.0,5,3420.0,Cash,4.7
+1961,2025-03-04,C0961,Rahul,Female,22,Mumbai,Maharashtra,Watch,Accessories,4,4500.0,0,18000.0,Net Banking,4.6
+1962,2025-01-09,C0962,Vikas,Female,27,Bhopal,Madhya Pradesh,Rice,Grocery,5,1200.0,5,5700.0,Net Banking,2.6
+1963,2025-05-23,C0963,Neha,Female,45,Delhi,Delhi,Headphones,Electronics,3,2000.0,0,6000.0,UPI,4.5
+1964,2025-02-02,C0964,Karan,Female,43,Indore,Madhya Pradesh,Mobile,Electronics,4,25000.0,0,100000.0,Net Banking,3.1
+1965,2025-01-13,C0965,Rohit,Male,35,Jaipur,Rajasthan,Headphones,Electronics,2,2000.0,10,3600.0,Card,4.2
+1966,2025-06-04,C0966,Rahul,Male,31,Mumbai,Maharashtra,Laptop,Electronics,3,55000.0,10,148500.0,Cash,4.2
+1967,2025-05-29,C0967,Neha,Female,39,Delhi,Delhi,Shoes,Fashion,5,3000.0,0,15000.0,Card,3.0
+1968,2025-01-28,C0968,Pooja,Male,55,Delhi,Delhi,Mobile,Electronics,5,25000.0,20,100000.0,Cash,4.9
+1969,2025-04-22,C0969,Anjali,Male,60,Indore,Madhya Pradesh,Shoes,Fashion,4,3000.0,10,10800.0,Cash,4.1
+1970,2025-05-28,C0970,Pooja,Male,45,Delhi,Delhi,Laptop,Electronics,1,55000.0,15,46750.0,Card,5.0
+1971,2025-05-24,C0971,Karan,Male,35,Bhopal,Madhya Pradesh,Mobile,Electronics,5,25000.0,10,112500.0,UPI,2.6
+1972,2025-03-21,C0972,Priya,Female,29,Mumbai,Maharashtra,Rice,Grocery,2,1200.0,20,1920.0,Net Banking,4.7
+1973,2025-04-01,C0973,Pooja,Male,38,Pune,Maharashtra,Shoes,Fashion,1,3000.0,15,2550.0,Card,4.0
+1974,2025-01-24,C0974,Karan,Male,56,Pune,Maharashtra,Mobile,Electronics,4,25000.0,20,80000.0,Cash,3.5
+1975,2025-03-05,C0975,Vikas,Male,48,Indore,Madhya Pradesh,Watch,Accessories,3,4500.0,20,10800.0,UPI,3.4
+1976,2025-03-30,C0976,Anjali,Male,26,Indore,Madhya Pradesh,Rice,Grocery,5,1200.0,0,6000.0,Card,2.8
+1977,2025-03-08,C0977,Vikas,Male,57,Jaipur,Rajasthan,Shoes,Fashion,2,3000.0,20,4800.0,Card,3.0
+1978,2025-02-16,C0978,Rahul,Male,33,Indore,Madhya Pradesh,Mobile,Electronics,3,25000.0,15,63750.0,Net Banking,4.6
+1979,2025-06-29,C0979,Neha,Female,36,Pune,Maharashtra,Headphones,Electronics,4,2000.0,10,7200.0,Net Banking,3.1
+1980,2025-05-08,C0980,Amit,Male,53,Pune,Maharashtra,Watch,Accessories,2,4500.0,20,7200.0,Cash,4.7
+1981,2025-06-22,C0981,Amit,Female,54,Delhi,Delhi,Watch,Accessories,3,4500.0,5,12825.0,Net Banking,3.1
+1982,2025-02-13,C0982,Anjali,Female,49,Indore,Madhya Pradesh,Mobile,Electronics,4,25000.0,20,80000.0,Net Banking,3.5
+1983,2025-03-10,C0983,Pooja,Male,55,Delhi,Delhi,Rice,Grocery,4,1200.0,15,4080.0,UPI,3.3
+1984,2025-04-14,C0984,Neha,Female,40,Pune,Maharashtra,Laptop,Electronics,1,55000.0,15,46750.0,Card,4.6
+1985,2025-01-26,C0985,Rahul,Female,50,Delhi,Delhi,Rice,Grocery,2,1200.0,10,2160.0,Cash,3.3
+1986,2025-06-29,C0986,Amit,Female,47,Delhi,Delhi,Mobile,Electronics,4,25000.0,0,100000.0,Net Banking,3.9
+1987,2025-01-13,C0987,Amit,Male,27,Pune,Maharashtra,Watch,Accessories,4,4500.0,20,14400.0,Net Banking,3.1
+1988,2025-06-20,C0988,Pooja,Male,51,Jaipur,Rajasthan,Rice,Grocery,3,1200.0,5,3420.0,UPI,4.4
+1989,2025-01-11,C0989,Karan,Male,46,Indore,Madhya Pradesh,Watch,Accessories,3,4500.0,20,10800.0,Card,4.5
+1990,2025-04-19,C0990,Sneha,Female,43,Pune,Maharashtra,Watch,Accessories,1,4500.0,15,3825.0,Net Banking,3.1
+1991,2025-02-09,C0991,Vikas,Male,18,Indore,Madhya Pradesh,Shoes,Fashion,2,3000.0,15,5100.0,UPI,4.9
+1992,2025-04-18,C0992,Sneha,Male,34,Jaipur,Rajasthan,Rice,Grocery,2,1200.0,15,2040.0,Net Banking,3.4
+1993,2025-02-20,C0993,Karan,Female,44,Pune,Maharashtra,Rice,Grocery,5,1200.0,20,4800.0,Net Banking,4.9
+1994,2025-02-17,C0994,Vikas,Male,35,Jaipur,Rajasthan,Watch,Accessories,5,4500.0,20,18000.0,Net Banking,4.0
+1995,2025-04-17,C0995,Sneha,Female,59,Jaipur,Rajasthan,Mobile,Electronics,5,25000.0,10,112500.0,Net Banking,4.0
+1996,2025-04-30,C0996,Vikas,Male,25,Pune,Maharashtra,Watch,Accessories,3,4500.0,0,13500.0,Net Banking,2.8
+1997,2025-02-13,C0997,Anjali,Female,41,Bhopal,Madhya Pradesh,Headphones,Electronics,3,2000.0,20,4800.0,Net Banking,3.4
+1998,2025-03-10,C0998,Pooja,Female,38,Jaipur,Rajasthan,Mobile,Electronics,2,25000.0,0,50000.0,Cash,3.7
+1999,2025-03-20,C0999,Rahul,Female,34,Indore,Madhya Pradesh,Shoes,Fashion,5,3000.0,10,13500.0,UPI,3.4
+2000,2025-04-18,C1000,Vikas,Female,52,Jaipur,Rajasthan,Headphones,Electronics,3,2000.0,5,5700.0,Cash,4.2
